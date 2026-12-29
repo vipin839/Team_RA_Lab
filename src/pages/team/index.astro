@@ -5,10 +5,12 @@ import Person from '../../components/Person.astro';
 import team from '../../data/team.json';
 import site from '../../data/site.json';
 const { pi, groups, projectStudents, alumni } = team;
+const id = (n: string) => `people-${n.toLowerCase().replace(/\W+/g, '-')}`;
+const sections = [...groups.map((g) => g.name), 'Project Students', 'Alumni'].map((n) => [id(n), n]);
 const faces = alumni.flatMap((g) => g.people).filter((p) => p.photo).slice(0, 8);
 ---
 <Base page="team" title="Team" description={`People at the Structural Biochemistry Lab, IIT Bombay, led by ${pi.name}.`}>
-  <header class="wrap page-head"><h1>Team</h1></header>
+  <header class="wrap page-head"><h1>Team</h1><nav class="jump" aria-label="On this page">{sections.map(([id, n]) => <a href={`#${id}`}>{n}</a>)}</nav></header>
   <div class="wrap"><img class="group-photo" src="/photos/group.webp" alt="The lab group standing together outdoors" width="1192" height="636" fetchpriority="high" /></div>
   <section class="wrap pi">
     <img class="pi-photo" src={`/photos/${pi.photo}.webp`} alt={`Portrait of ${pi.name}`} width="840" height="933" loading="lazy" />
@@ -23,10 +25,10 @@ const faces = alumni.flatMap((g) => g.people).filter((p) => p.photo).slice(0, 8)
     </div>
   </section>
   {groups.map((g) => (
-    <section class="wrap group"><h2>{g.name}</h2><ul class:list={['cards', { few: g.people.length < 3 }]}>{g.people.map((p) => <li><Person p={p} role={g.name === 'Staff'} /></li>)}</ul></section>
+    <section class="wrap group" id={id(g.name)}><h2>{g.name}</h2><ul class:list={['cards', { few: g.people.length < 3 }]}>{g.people.map((p) => <li><Person p={p} role={g.name === 'Staff'} /></li>)}</ul></section>
   ))}
-  <section class="wrap group"><h2>Project Students</h2><ul class="plain-people">{projectStudents.map((p) => <li><h3>{p.name}</h3><p>{p.note}</p></li>)}</ul></section>
-  <section class="alumni"><div class="wrap alumni-link">
+  <section class="wrap group" id={id('Project Students')}><h2>Project Students</h2><ul class="plain-people">{projectStudents.map((p) => <li><h3>{p.name}</h3><p>{p.note}</p></li>)}</ul></section>
+  <section class="alumni" id={id('Alumni')}><div class="wrap alumni-link">
     <h2>Alumni</h2>
     <ul class="faces" aria-hidden="true">{faces.map((p) => <li><img src={`/photos/${p.photo}.webp`} alt="" width="480" height="480" loading="lazy" /></li>)}</ul>
     <a class="btn" href="/team/alumni/">View all alumni</a>

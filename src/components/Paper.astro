@@ -4,7 +4,9 @@ const { p, level = 3 } = Astro.props;
 const H = `h${level}`;
 const href = p.url ?? `https://doi.org/${p.doi}`;
 const authors = p.authors.split(', ');
+// A surname and its initials stay on one line.
+const keep = (a: string) => a.replace(/ (?=[A-Z]+$)/, '\u00a0');
 ---
-<H class="paper-title"><a href={href} rel="noopener" set:html={sci(p.title)} /></H>
-<p class="paper-authors">{authors.map((a: string, i: number) => <>{a === 'Anand R' ? <b>{a}</b> : a}{i < authors.length - 1 && ', '}</>)}</p>
+<H class="paper-title"><a href={href} rel="noopener"><Fragment set:html={sci(p.title)} /><svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.500 10.500 10.300 1.700M3.500 1.500h7v7"/></svg></a></H>
+<p class="paper-authors">{authors.map((a: string, i: number) => <>{a === 'Anand R' ? <b>{keep(a)}</b> : keep(a)}{i < authors.length - 1 && ', '}</>)}</p>
 <p class="paper-ref"><cite>{p.journal}</cite> {p.ref} ({p.year}){p.pmc && <> <a href={`https://pmc.ncbi.nlm.nih.gov/articles/${p.pmc}/`} rel="noopener">Free full text</a></>}</p>

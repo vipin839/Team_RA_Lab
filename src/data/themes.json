@@ -2,7 +2,7 @@
  {
   "slug": "antibiotic-resistance",
   "name": "RNA Methyltransferase",
-  "short": "Enzymes in these gene cassettes, such as methyltransferases, are capable of post-translationally modifying ribosome, the main target site of these antibiotics.",
+  "short": "We aim to reverse resistance by understanding the origins of resistance itself.",
   "alt": "A 50S ribosomal subunit and a methyltransferase that confers antibiotic resistance. An inset shows the drug binding site; arrows lead from the modified ribosome to a super bug.",
   "text": [
    {
@@ -46,7 +46,7 @@
  {
   "slug": "purine-biosynthesis",
   "name": "Understanding regulatory switches in PurL",
-  "short": "Our group has been trying to understand the working of this 140 kDa allosterically regulated bi-functional enzyme.",
+  "short": "Our recent work has unraveled an allosteric switch that helps in coordinating the reaction at the two 25 Å distal reaction centers.",
   "alt": "PurL as one large protein in eukaryotes, beside the three-protein PurS, PurL and PurQ complex in prokaryotes.",
   "text": [
    {
@@ -66,7 +66,7 @@
  {
   "slug": "nucleobase-deaminases",
   "name": "Nucleobase Deaminase",
-  "short": "These enzymes show remarkable fidelity in function and interesting are evolutionary divergent between human and bacterial systems.",
+  "short": "In an effort to find new drug targets the Anand laboratory have chosen nucleobase deaminases as potential drugable targets.",
   "alt": "A similarity map of deaminase families, with close-ups of a guanine deaminase and a novel mycobacterial deaminase.",
   "text": [
    {

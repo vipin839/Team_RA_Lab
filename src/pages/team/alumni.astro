@@ -3,11 +3,13 @@ import Base from '../../layouts/Base.astro';
 import Person from '../../components/Person.astro';
 import team from '../../data/team.json';
 const { alumni, projectAlumni } = team;
+const id = (n: string) => `former-${n.toLowerCase().replace(/\W+/g, '-')}`;
+const sections = [...alumni.map((g) => g.name), 'Project Students'].map((n) => [id(n), n]);
 ---
 <Base page="team-alumni" title="Alumni" description="Former postdoctoral fellows, PhD students and project students of the Structural Biochemistry Lab, IIT Bombay.">
-  <header class="wrap page-head"><a class="up" href="/team/">Team</a><h1>Alumni</h1></header>
+  <header class="wrap page-head"><a class="up" href="/team/">Team</a><h1>Alumni</h1><nav class="jump" aria-label="On this page">{sections.map(([i, n]) => <a href={`#${i}`}>{n}</a>)}</nav></header>
   <div class="alumni"><div class="wrap">
-    {alumni.map((g) => <section><h2>{g.name}</h2><ul class="rows">{g.people.map((p) => <li><Person p={p} row /></li>)}</ul></section>)}
-    <section><h2>Project Students</h2><ul class="names">{projectAlumni.map((n) => <li>{n}</li>)}</ul></section>
+    {alumni.map((g) => <section id={id(g.name)}><h2>{g.name}</h2><ul class="rows">{g.people.map((p) => <li><Person p={p} row /></li>)}</ul></section>)}
+    <section id={id('Project Students')}><h2>Project Students</h2><ul class="names">{projectAlumni.map((n) => <li>{n}</li>)}</ul></section>
   </div></div>
 </Base>

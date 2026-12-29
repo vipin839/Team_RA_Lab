@@ -3,14 +3,20 @@ import { sci } from '../scripts/sci';
 import Base from '../layouts/Base.astro';
 import Viewer from '../components/Viewer.astro';
 import Out from '../components/Out.astro';
+import StageNote from '../components/StageNote.astro';
 import Paper from '../components/Paper.astro';
 import themes from '../data/themes.json';
 import structures from '../data/structures.json';
 import pubs from '../data/publications.json';
 import site from '../data/site.json';
 import Figure from '../components/Figure.astro';
+import SlideBar from '../components/SlideBar.astro';
+import research from '../data/research.json';
 const hero = structures[0];
 const latest = pubs.slice(0, 3);
+// The sentence of the lab's own introduction that names its research areas.
+const areas = site.welcome[1].slice(site.welcome[1].indexOf('Our major research areas'));
+const areaOf = (slug: string) => research.sections.find((s) => s.topics.includes(slug) && s.topics.length > 1)?.name;
 ---
 <Base page="home">
   <section class="hero" data-stage>
@@ -22,6 +28,7 @@ const latest = pubs.slice(0, 3);
     </div>
     <div class="hero-stage">
       <Viewer s={hero} eager label={`${hero.name}, drawn with one sphere for every atom and a colour for each chain`} />
+      <StageNote />
       <div class="stage-controls">
         <Out href={`https://www.rcsb.org/structure/${hero.id}`}>PDB {hero.id}</Out>
         <button type="button" data-act="spin">Pause rotation</button>
@@ -34,14 +41,15 @@ const latest = pubs.slice(0, 3);
   <section class="wrap band about">
     <h2>Welcome to the Structural Biochemistry Group</h2>
     <img src="/photos/lab-1.webp" alt="Two lab members working at the computers used for structure analysis" width="1200" height="800" loading="lazy" />
-    <div class="about-text"><p set:html={sci(site.welcome[0])} /><a class="btn" href="/about/">View more about the lab</a></div>
+    <div class="about-text"><p set:html={sci(areas)} /><a class="btn" href="/about/">View more about the lab</a></div>
   </section>
 
   <section class="areas"><div class="wrap band">
     <div class="head-row"><h2>Research areas</h2><a class="btn quiet" href="/research/">View all research</a></div>
     <ul class="area-list swipe" aria-label="Research areas">
-      {themes.map((t) => <li><a href={`/research/${t.slug}/`}><Figure slug={t.slug} alt="" /><div><h3>{t.name}</h3><p set:html={sci(t.short)} /><span class="more">View more</span></div></a></li>)}
+      {themes.map((t) => <li><a href={`/research/${t.slug}/`}><Figure slug={t.slug} alt="" /><div><h3>{t.name}</h3>{areaOf(t.slug) && <p class="in-area">{areaOf(t.slug)}</p>}<p set:html={sci(t.short)} /><span class="more">View more</span></div></a></li>)}
     </ul>
+    <SlideBar count={themes.length} label="Move through the research areas" seconds={5} />
   </div></section>
 
   <section class="gallery-band">
@@ -55,6 +63,7 @@ const latest = pubs.slice(0, 3);
           </a></li>
         ))}
       </ul>
+      <SlideBar count={6} label="Move through the structures" seconds={3.5} />
       <a class="btn light" href="/structures/">See all {structures.length} structures</a>
     </div>
   </section>

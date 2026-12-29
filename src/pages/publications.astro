@@ -4,29 +4,37 @@ import Paper from '../components/Paper.astro';
 import pubs from '../data/publications.json';
 import patents from '../data/patents.json';
 import themes from '../data/themes.json';
+import research from '../data/research.json';
+import { fullNames } from '../data/people';
 const years = [...new Set(pubs.map((p) => p.year))];
-const topics = [...themes.map((t) => [t.slug, t.name]), ['other', 'Other work']];
+const total = (slug: string) => pubs.filter((p) => p.theme === slug).length;
+const name = (slug: string) => themes.find((t) => t.slug === slug)?.name ?? '';
+// Topics under the lab's research areas, as on the Research page.
+const groups = [...research.sections.map((s) => ({ area: s.topics.length > 1 ? s.name : '', topics: s.topics.map((t) => [t, name(t)]) })), { area: '', topics: [['other', 'Other work']] }];
+const SHORT: Record<string, string> = { 'Journal of the American Chemical Society': 'JACS', 'Nucleic Acids Research': 'NAR', 'Journal of Biological Chemistry': 'JBC', 'Journal of Structural Biology': 'JSB', 'Journal of Physical Chemistry B': 'JPC', 'Biochimica et Biophysica Acta': 'BBA' };
+// Words people search for that the entry itself does not show.
+const extra = (p: (typeof pubs)[number]) => [name(p.theme), research.sections.find((s) => s.topics.includes(p.theme))?.name, SHORT[p.journal], ...fullNames(p.authors, p.doi)].filter(Boolean).join(' ');
 ---
 <Base page="publications" title="Publications" description={`${pubs.length} papers from Dr. Ruchi Anand and the Structural Biochemistry Lab, IIT Bombay, searchable by topic, author and journal.`}>
   <header class="wrap page-head"><h1>Publications</h1></header>
   <div class="wrap pubs" data-pubs>
     <form class="filters" role="search">
       <div><label for="pub-q">Search papers</label><input id="pub-q" name="q" type="search" autocomplete="off" placeholder="Title, author or journal" /></div>
-      <fieldset><legend>Topic</legend>
-        <label><input type="radio" name="topic" value="" checked /><span>All topics</span></label>
-        {topics.map(([v, l]) => <label><input type="radio" name="topic" value={v} /><span>{l}</span></label>)}
-      </fieldset>
       <p class="count" role="status" data-count>{pubs.length} papers</p>
+      <fieldset><legend>Topic</legend>
+        <label><input type="radio" name="topic" value="" checked /><span><b>All topics</b> <small>{pubs.length}<span class="sr"> papers</span></small></span></label>
+        {groups.map((g) => <>{g.area && <p class="filter-area">{g.area}</p>}{g.topics.map(([v, l]) => <label><input type="radio" name="topic" value={v} /><span><b>{l}</b> <small>{total(v)}<span class="sr"> papers</span></small></span></label>)}</>)}
+      </fieldset>
     </form>
     <div class="years">
       {years.map((y) => (
         <section class="year" data-year>
           <h2>{y}</h2>
-          <ol class="papers">{pubs.filter((p) => p.year === y).map((p) => <li data-topic={p.theme}><Paper p={p} /></li>)}</ol>
+          <ol class="papers">{pubs.filter((p) => p.year === y).map((p) => <li data-topic={p.theme} data-extra={extra(p)}><Paper p={p} /></li>)}</ol>
         </section>
       ))}
       <button type="button" class="btn quiet show-more" data-more hidden>Show more papers</button>
-      <div class="empty" data-empty hidden><p>No papers match this search.</p><button type="button" class="btn quiet" data-clear>Clear search and topic</button></div>
+      <div class="empty" data-empty hidden><p>No papers match this search. Authors are listed by surname and initial, for example Anand R.</p><button type="button" class="btn quiet" data-clear>Clear search and topic</button></div>
     </div>
   </div>
   <section class="wrap band split patents">

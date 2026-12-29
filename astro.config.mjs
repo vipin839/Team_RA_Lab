@@ -9,4 +9,6 @@ export default defineConfig({
   // when the hidden .nojekyll file is missing.
   build: { format: 'directory', inlineStylesheets: 'never', assets: 'assets' },
   devToolbar: { enabled: false },
+  // Keeps media queries in the form that phones from 2021 understand.
+  vite: { build: { cssTarget: ['chrome100', 'safari15', 'firefox100'] } },
 });

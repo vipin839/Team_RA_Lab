@@ -151,7 +151,7 @@ export class Molecule {
 
   load(data: StructureData, chainColors: Record<string, string> = {}, mode: Mode = 'atoms') {
     this.data = data; this.chainColors = chainColors; this.mode = mode;
-    this.rot = this.home; this.glide = [0, 0];
+    this.rot = this.home; this.glide = [0, 0]; this.zoom = this.opt.zoom ?? 1;
     this.upload();
     this.request();
   }
