@@ -102,7 +102,8 @@ if (pubs) {
   const items = $$('li[data-topic]', pubs).map((el) => ({ el, text: fold(el.textContent!.replace(/\s+/g, ' ')) }));
   const more = $<HTMLButtonElement>('[data-more]', pubs)!;
   const STEP = 12;
-  let limit = STEP;
+  // Kept in the history entry, so a reload or Back shows as many papers as before.
+  let limit = Math.max(STEP, Number(history.state?.limit) || STEP);
   const topic = () => $<HTMLInputElement>('[name=topic]:checked', form)!.value;
   const apply = () => {
     const words = fold(q.value).split(/\s+/).filter(Boolean);
@@ -111,16 +112,20 @@ if (pubs) {
     for (const { el, text } of items) {
       const ok = (!t || el.dataset.topic === t) && words.every((w) => text.includes(w));
       if (ok) n++;
-      el.hidden = !ok || n > limit;
+      el.hidden = !ok;
+      el.toggleAttribute('data-cut', ok && n > limit);
     }
-    $$('[data-year]', pubs).forEach((y) => { y.hidden = !$('li:not([hidden])', y); });
+    $$('[data-year]', pubs).forEach((y) => {
+      y.hidden = !$('li:not([hidden])', y);
+      y.toggleAttribute('data-cut', !$('li:not([hidden], [data-cut])', y));
+    });
     $('[data-empty]', pubs)!.hidden = n > 0;
     more.hidden = n <= limit;
     $('[data-count]', pubs)!.textContent = n === items.length ? `${n} papers` : `${n} of ${items.length} papers`;
     if (!document.documentElement.dataset.preview) {
       const u = new URL(location.href);
       for (const [k, v] of [['q', q.value.trim()], ['topic', t]]) v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
-      history.replaceState(null, '', u);
+      history.replaceState({ limit }, '', u);
     }
   };
   const params = new URLSearchParams(location.search);

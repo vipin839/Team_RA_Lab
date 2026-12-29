@@ -76,7 +76,8 @@ address { font-style: normal; }
 .viewer canvas { opacity: 0; touch-action: pan-y; cursor: grab; }
 .viewer canvas.grabbing { cursor: grabbing; }
 .viewer.live canvas { opacity: 1; }
-.viewer.live .poster { visibility: hidden; }
+/* Not visibility: hidden, so screen readers keep the description. */
+.viewer.live .poster { opacity: 0; }
 .stage-controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; padding-inline: 16px; font-size: .95rem; }
 .stage-controls a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; }
 .stage-controls button { min-height: 44px; min-width: 44px; padding: 6px 16px; border: 1.5px solid #7f9cc2; border-radius: 99px; background: #051a33b0; font-variant-numeric: tabular-nums; }
@@ -195,6 +196,8 @@ html:not(.js) .filters { display: none; }
 .count { margin-top: 20px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .year + .year { margin-top: 56px; }
 .year h2 { padding-bottom: 14px; margin-bottom: 22px; border-bottom: 2px solid var(--ink); font-variant-numeric: tabular-nums; }
+/* Papers past the "Show more" limit: off screen, but always printed. */
+@media screen { [data-cut] { display: none; } }
 .show-more { margin-block-start: 40px; }
 .empty { padding: 40px 0; }
 .empty .btn { margin-top: 20px; }
@@ -346,7 +349,7 @@ html:not(.js) .filters { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important; } }
 @media print {
-  .site-head nav, .menu-btn, .site-foot, .filters, .stage-controls { display: none !important; }
+  .site-head nav, .menu-btn, .site-foot, .filters, .show-more, .stage-controls { display: none !important; }
   body { background: none; font-size: 11pt; }
   .pubs { grid-template-columns: 1fr; }
 }

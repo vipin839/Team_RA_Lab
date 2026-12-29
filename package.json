@@ -20,5 +20,8 @@
   "dependencies": {
     "@fontsource-variable/schibsted-grotesk": "^6.0.1",
     "astro": "^7.5.4"
+  },
+  "devDependencies": {
+    "fflate": "^0.8.4"
   }
 }

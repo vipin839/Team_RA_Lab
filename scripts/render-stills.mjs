@@ -4,6 +4,7 @@
 //   npm run stills             or   npm run stills -- 8WLX
 import { readFile, mkdir } from 'node:fs/promises';
 import { stripTypeScriptTypes, createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 const { chromium } = createRequire(import.meta.url)('playwright');
 
@@ -25,7 +26,7 @@ for (const s of list) {
   const data = JSON.parse(await readFile(new URL(`public/data/${s.id.toLowerCase()}.json`, root)));
   const url = await page.evaluate(([d, c]) => { window.mol.load(d, c); window.mol.draw(); return document.querySelector('canvas').toDataURL('image/png'); }, [data, s.colors ?? {}]);
   const out = new URL(`public/img/${s.id.toLowerCase()}.webp`, root);
-  const info = await sharp(Buffer.from(url.split(',')[1], 'base64')).webp({ quality: 82, alphaQuality: 90 }).toFile(out.pathname);
+  const info = await sharp(Buffer.from(url.split(',')[1], 'base64')).webp({ quality: 82, alphaQuality: 90 }).toFile(fileURLToPath(out));
   console.log(`${s.id}: ${(info.size / 1024).toFixed(0)} KB`);
 }
 
@@ -38,5 +39,5 @@ body{margin:0;width:1200px;height:630px;background:radial-gradient(50% 80% at 74
 div{position:absolute;left:72px;top:150px}h1{margin:28px 0 22px;font-size:84px;line-height:1;letter-spacing:-.04em;width:620px}p{margin:0;font-size:29px;color:#d5e3f7}img{position:absolute;right:20px;top:15px;width:600px}</style>
 <img src="data:image/webp;base64,${still}"><div>${logo}<h1>Structural Biochemistry Lab</h1><p>Dr. Ruchi Anand, IIT Bombay</p></div>`);
 await page.evaluate(() => document.fonts.ready);
-await page.screenshot({ path: new URL('public/og.png', root).pathname });
+await page.screenshot({ path: fileURLToPath(new URL('public/og.png', root)) });
 await browser.close();

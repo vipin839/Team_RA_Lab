@@ -5,7 +5,6 @@ import Person from '../../components/Person.astro';
 import team from '../../data/team.json';
 import site from '../../data/site.json';
 const { pi, groups, projectStudents, alumni } = team;
-const count = alumni.reduce((n, g) => n + g.people.length, 0);
 const faces = alumni.flatMap((g) => g.people).filter((p) => p.photo).slice(0, 8);
 ---
 <Base page="team" title="Team" description={`People at the Structural Biochemistry Lab, IIT Bombay, led by ${pi.name}.`}>
@@ -30,6 +29,6 @@ const faces = alumni.flatMap((g) => g.people).filter((p) => p.photo).slice(0, 8)
   <section class="alumni"><div class="wrap alumni-link">
     <h2>Alumni</h2>
     <ul class="faces" aria-hidden="true">{faces.map((p) => <li><img src={`/photos/${p.photo}.webp`} alt="" width="480" height="480" loading="lazy" /></li>)}</ul>
-    <a class="btn" href="/team/alumni/">View all {count} alumni</a>
+    <a class="btn" href="/team/alumni/">View all alumni</a>
   </div></section>
 </Base>

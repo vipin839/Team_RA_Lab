@@ -5,6 +5,8 @@ import { defineConfig } from 'astro/config';
 // username.github.io, username.github.io/repository, or a custom domain.
 export default defineConfig({
   trailingSlash: 'always',
-  build: { format: 'directory', inlineStylesheets: 'never' },
+  // Not the default "_astro": GitHub Pages skips folders that start with an underscore
+  // when the hidden .nojekyll file is missing.
+  build: { format: 'directory', inlineStylesheets: 'never', assets: 'assets' },
   devToolbar: { enabled: false },
 });

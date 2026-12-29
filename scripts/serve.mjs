@@ -12,11 +12,11 @@ http.createServer(async (req, res) => {
     const url = decodeURIComponent(req.url.split('?')[0]);
     if (!url.startsWith(base)) throw 0;
     let file = path.join(root, url.slice(base.length));
-    if (!file.startsWith(root)) throw 0;
+    if (file !== root && !file.startsWith(root + path.sep)) throw 0;
     if ((await stat(file)).isDirectory()) {
       if (!url.endsWith('/')) { res.writeHead(301, { location: url + '/' }); return res.end(); }
       file = path.join(file, 'index.html');
     }
     await send(200, file);
   } catch { await send(404, path.join(root, '404.html')).catch(() => res.end()); }
-}).listen(+port, () => console.log(`http://localhost:${port}${base}`));
+}).listen(+port, '127.0.0.1', () => console.log(`http://localhost:${port}${base}`));

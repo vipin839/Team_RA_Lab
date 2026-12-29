@@ -27,7 +27,7 @@ const show=()=>{const h=location.hash.slice(1);const pages=[...document.querySel
 if(h==='main')return;const spot=h&&document.getElementById(h),inner=spot&&spot.closest('[data-route]');const on=pages.find(p=>p.dataset.route===h)||inner||pages.find(p=>p.dataset.route==='home');
 pages.forEach(p=>p.hidden=p!==on);document.title=on.dataset.title;
 document.querySelectorAll('#site-nav a').forEach(a=>{const s=a.hash.slice(1);s===on.dataset.route||on.dataset.route.startsWith(s+'-')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
-inner?spot.scrollIntoView():scrollTo(0,0)};addEventListener('hashchange',show);show()}</script>`;
+on===inner?spot.scrollIntoView():scrollTo(0,0)};addEventListener('hashchange',show);show()}</script>`;
 const order = ['home', ...Object.keys(parts).filter((k) => k !== 'home').sort()];
 shell = shell.replace(/<main id="main"[\s\S]*<\/main>/, () => `<main id="main">${order.map((k) => parts[k]).join('\n')}</main>`)
   .replace('<html lang="en">', '<html lang="en" data-preview="1">')
@@ -49,6 +49,6 @@ shell = await swap(shell, /<link rel="stylesheet" href="\.\/([^"]+)">/g, async (
 });
 shell = await swap(shell, /<script type="module" src="\.\/([^"]+)"><\/script>/g, async ([, p]) => `<script type="module">${await readFile(path.join(dist, p), 'utf8')}</script>`);
 shell = await swap(shell, /(src|href)="\.\/((?:photos|figures)\/[^"]+|favicon\.svg)"/g, async ([, a, p]) => `${a}="${await uri(p)}"`);
-for (const d of ['_astro', 'photos', 'figures', 'favicon.svg']) await rm(path.join(out, d), { recursive: true, force: true });
+for (const d of ['assets', 'photos', 'figures', 'favicon.svg']) await rm(path.join(out, d), { recursive: true, force: true });
 await writeFile(path.join(out, 'index.html'), shell);
 console.log(`preview/index.html holds ${order.length} pages: ${order.join(', ')}`);
