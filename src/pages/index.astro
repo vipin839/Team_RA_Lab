@@ -39,7 +39,7 @@ const latest = pubs.slice(0, 3);
 
   <section class="areas"><div class="wrap band">
     <div class="head-row"><h2>Research areas</h2><a class="btn quiet" href="/research/">View all research</a></div>
-    <ul class="area-list swipe" tabindex="0" aria-label="Research areas">
+    <ul class="area-list swipe" aria-label="Research areas">
       {themes.map((t) => <li><a href={`/research/${t.slug}/`}><Figure slug={t.slug} alt="" /><div><h3>{t.name}</h3><p set:html={sci(t.short)} /><span class="more">View more</span></div></a></li>)}
     </ul>
   </div></section>
@@ -47,11 +47,11 @@ const latest = pubs.slice(0, 3);
   <section class="gallery-band">
     <div class="wrap">
       <div class="head-row"><h2>Structure gallery</h2><p>Drawn from the coordinates in the Protein Data Bank, with a colour for each chain. Open one to turn it in 3D.</p></div>
-      <ul class="stills swipe" tabindex="0" aria-label="Structures">
+      <ul class="stills swipe" aria-label="Structures">
         {structures.slice(0, 6).map((s) => (
           <li><a href={`/structures/#${s.id.toLowerCase()}`} data-pick={s.id.toLowerCase()}>
             <img src={`/img/${s.id.toLowerCase()}.webp`} alt="" width="600" height="600" loading="lazy" />
-            <span class="still-name">{s.id}</span><span class="still-id">{s.name}</span>
+            <span class="still-name">{s.id}</span><span class="still-id" set:html={sci(s.name)} />
           </a></li>
         ))}
       </ul>

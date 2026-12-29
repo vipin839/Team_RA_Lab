@@ -14,5 +14,6 @@ const H = 'h3';
     <H>{p.name}</H>
     {role && <p class="role">{p.role}</p>}
     {facts.map((f: string) => { const m = f.match(/^(Education|Research Area|Moved to|Current Affiliation): (.*)$/); return m ? <p><b>{m[1]}</b> {m[2]}</p> : <p>{f}</p>; })}
+    {row && p.links && <p class="profiles">{p.links.map(([label, url]: string[]) => <a href={url} rel="noopener" aria-label={`${label} profile of ${p.name}`}>{label}</a>)}</p>}
   </div>
 </div>

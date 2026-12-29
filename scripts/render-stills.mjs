@@ -1,4 +1,4 @@
-// Draws public/img/<id>.webp for every structure, and the social sharing image,
+// Draws public/img/<id>.webp and a small copy for the picker for every structure, and the social sharing image,
 // with the site's own renderer in headless Chromium. Needs Playwright:
 //   npm i --no-save playwright && npx playwright install chromium
 //   npm run stills             or   npm run stills -- 8WLX
@@ -13,7 +13,7 @@ const list = JSON.parse(await readFile(new URL('src/data/structures.json', root)
 const only = process.argv.slice(2).map((s) => s.toUpperCase());
 const code = stripTypeScriptTypes(await readFile(new URL('src/scripts/molecule.ts', root), 'utf8'), { mode: 'transform' })
   .replace(/^export /gm, '');
-await mkdir(new URL('public/img/', root), { recursive: true });
+await mkdir(new URL('public/img/small/', root), { recursive: true });
 
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
 const page = await browser.newPage({ viewport: { width: 1200, height: 1200 } });
@@ -27,6 +27,7 @@ for (const s of list) {
   const url = await page.evaluate(([d, c]) => { window.mol.load(d, c); window.mol.draw(); return document.querySelector('canvas').toDataURL('image/png'); }, [data, s.colors ?? {}]);
   const out = new URL(`public/img/${s.id.toLowerCase()}.webp`, root);
   const info = await sharp(Buffer.from(url.split(',')[1], 'base64')).webp({ quality: 82, alphaQuality: 90 }).toFile(fileURLToPath(out));
+  await sharp(fileURLToPath(out)).resize(180).webp({ quality: 82 }).toFile(fileURLToPath(new URL(`public/img/small/${s.id.toLowerCase()}.webp`, root)));
   console.log(`${s.id}: ${(info.size / 1024).toFixed(0)} KB`);
 }
 

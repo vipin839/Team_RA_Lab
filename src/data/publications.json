@@ -222,8 +222,7 @@
   "authors": "Sahu S, Anand R",
   "journal": "The World Scientific Reference of Water Science",
   "ref": "Volume 1",
-  "doi": "",
-  "url": "https://www.worldscientific.com/worldscibooks/10.1142/12514-vol1"
+  "doi": "10.1142/9789811245770_0004"
  },
  {
   "year": 2021,
@@ -311,7 +310,7 @@
  },
  {
   "year": 2019,
-  "theme": "gene-regulation",
+  "theme": "other",
   "title": "Use of 6-methylisoxanthopterin, a fluorescent guanine analog, to probe Fob1-mediated dynamics at the stalling fork barrier DNA sequences",
   "authors": "Mariam J, Krishnamoorthy G, Anand R",
   "journal": "Chemistry – An Asian Journal",
@@ -372,7 +371,7 @@
  },
  {
   "year": 2017,
-  "theme": "gene-regulation",
+  "theme": "other",
   "title": "Site-specific fluorescence dynamics to probe polar arrest by Fob1 in replication fork barrier sequences",
   "authors": "Biswas A, Mariam J, Kombrabail M, Narayan S, Krishnamoorthy G, Anand R",
   "journal": "ACS Omega",
@@ -629,7 +628,7 @@
  },
  {
   "year": 2004,
-  "theme": "purine-biosynthesis",
+  "theme": "other",
   "title": "Structures of purine 2′-deoxyribosyltransferase, substrate complexes, and the ribosylated enzyme intermediate at 2.0 Å resolution",
   "authors": "Anand R, Kaminski PA, Ealick SE",
   "journal": "Biochemistry",

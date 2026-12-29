@@ -23,7 +23,7 @@ const shown = structures.filter((s) => s.theme === t.slug);
   </div>
   {shown.length > 0 && <section class="gallery-band"><div class="wrap">
     <h2>Structures on this topic</h2>
-    <ul class="stills swipe" tabindex="0" aria-label="Structures on this topic">{shown.map((s) => <li><a href={`/structures/#${s.id.toLowerCase()}`} data-pick={s.id.toLowerCase()}>
+    <ul class="stills swipe" aria-label="Structures on this topic">{shown.map((s) => <li><a href={`/structures/#${s.id.toLowerCase()}`} data-pick={s.id.toLowerCase()}>
       <img src={`/img/${s.id.toLowerCase()}.webp`} alt="" width="1200" height="1200" loading="lazy" /><span class="still-name">{s.id}</span><span class="still-id" set:html={sci(s.name)} /></a></li>)}</ul>
   </div></section>}
   <section class="wrap band split">

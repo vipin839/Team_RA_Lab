@@ -10,7 +10,7 @@ Protein Data Bank coordinates.
 
 ## Work on it
 
-Needs Node.js 22 or newer.
+Needs Node.js 22.23.4 or newer.
 
 ```bash
 npm install

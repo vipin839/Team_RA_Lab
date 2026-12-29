@@ -89,7 +89,7 @@ export class Molecule {
   private extent = 40;
   private rot: Mat3;
   private home: Mat3;
-  private glide = 0; // radians still to turn after a "Turn 30°" press
+  private glide = [0, 0]; // radians still to turn and tilt after a button press
   private visible = true;
   private raf = 0;
   private last = 0;
@@ -98,6 +98,8 @@ export class Molecule {
   private mode: Mode = 'atoms';
   private observers: { disconnect(): void }[] = [];
   onchange?: () => void;
+  onlost?: () => void;
+  onrestored?: () => void;
 
   constructor(private canvas: HTMLCanvasElement, private opt: MoleculeOptions = {}) {
     const gl = canvas.getContext('webgl2', { antialias: true, alpha: true, preserveDrawingBuffer: false });
@@ -108,8 +110,8 @@ export class Molecule {
     this.home = mul(rotX(opt.tilt ?? 0.18), rotY(opt.turn ?? -0.3));
     this.rot = this.home;
     this.setup();
-    canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); cancelAnimationFrame(this.raf); this.raf = 0; });
-    canvas.addEventListener('webglcontextrestored', () => { this.setup(); if (this.data) this.upload(); this.request(); });
+    canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); cancelAnimationFrame(this.raf); this.raf = 0; this.onlost?.(); });
+    canvas.addEventListener('webglcontextrestored', () => { this.setup(); if (this.data) this.upload(); this.request(); this.onrestored?.(); });
     const ro = new ResizeObserver(() => this.request());
     ro.observe(canvas);
     const io = new IntersectionObserver(([e]) => { this.visible = e.isIntersecting; if (this.visible) this.request(); });
@@ -149,7 +151,7 @@ export class Molecule {
 
   load(data: StructureData, chainColors: Record<string, string> = {}, mode: Mode = 'atoms') {
     this.data = data; this.chainColors = chainColors; this.mode = mode;
-    this.rot = this.home; this.glide = 0;
+    this.rot = this.home; this.glide = [0, 0];
     this.upload();
     this.request();
   }
@@ -203,12 +205,13 @@ export class Molecule {
   }
 
   toggle() { this.spinning = !this.spinning; this.request(); this.onchange?.(); }
-  turn(deg: number) {
+  turn(deg: number, axis: 0 | 1 = 0) {
     const rad = (deg * Math.PI) / 180;
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) this.rot = mul(rotY(rad), this.rot);
-    else this.glide += rad;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) this.rot = mul([rotY, rotX][axis](rad), this.rot);
+    else this.glide[axis] += rad;
     this.request();
   }
+  get lost() { return this.gl.isContextLost(); }
   setZoom(z: number) { this.zoom = Math.min(3, Math.max(0.6, z)); this.request(); }
   request() { if (!this.raf && !this.gl.isContextLost()) this.raf = requestAnimationFrame((t) => this.frame(t)); }
 
@@ -217,10 +220,11 @@ export class Molecule {
     const dt = this.last ? Math.min(0.05, (t - this.last) / 1000) : 0;
     this.last = t;
     let moving = false;
-    if (this.glide) {
-      const step = Math.abs(this.glide) < 0.004 ? this.glide : this.glide * Math.min(1, dt * 7);
-      this.rot = mul(rotY(step), this.rot); this.glide -= step; moving = true;
-    }
+    this.glide.forEach((g, axis) => {
+      if (!g) return;
+      const step = Math.abs(g) < 0.004 ? g : g * Math.min(1, dt * 7);
+      this.rot = mul([rotY, rotX][axis](step), this.rot); this.glide[axis] -= step; moving = true;
+    });
     if (this.spinning) { this.rot = mul(rotY(dt * 0.22), this.rot); moving = true; }
     this.draw();
     if (moving && this.visible && this.canvas.isConnected) this.request(); else this.last = 0;

@@ -45,7 +45,10 @@ for (const stage of $$('[data-stage]')) {
       mol ??= new Molecule(canvas);
       const data = await getData(url);
       if (mine !== ticket) return;
+      if (mol.lost) throw new Error('the graphics context is lost');
       mol.onchange = sync;
+      mol.onlost = fail;
+      mol.onrestored = () => { stage.classList.remove('no-3d'); box.classList.add('live'); };
       mol.load(data, JSON.parse(colors || '{}'), backbone ? 'backbone' : 'atoms');
       mol.draw();
       stage.classList.remove('no-3d');
@@ -56,6 +59,7 @@ for (const stage of $$('[data-stage]')) {
 
   act('spin')?.addEventListener('click', () => mol?.toggle());
   act('turn')?.addEventListener('click', () => mol?.turn(30));
+  act('tilt')?.addEventListener('click', () => mol?.turn(30, 1));
   act('in')?.addEventListener('click', () => mol?.setZoom(mol.zoom * 1.25));
   act('out')?.addEventListener('click', () => mol?.setZoom(mol.zoom / 1.25));
   act('mode')?.addEventListener('click', () => { backbone = !backbone; mol?.setMode(backbone ? 'backbone' : 'atoms'); sync(); });
@@ -75,7 +79,15 @@ for (const stage of $$('[data-stage]')) {
       if (!b) return;
       buttons.forEach((q) => q.setAttribute('aria-pressed', String(q === b)));
       $$('[data-info]', stage).forEach((a) => { a.hidden = a.dataset.info !== id; });
-      poster.src = $('img', b)!.getAttribute('src')!;
+      // Hide the previous still until the new one is there, so a name never sits beside another molecule.
+      box.classList.add('waiting');
+      poster.onload = poster.onerror = () => box.classList.remove('waiting');
+      poster.src = poster.getAttribute('src')!.replace(/[^/]+$/, `${id}.webp`);
+      if (poster.complete && poster.naturalWidth) box.classList.remove('waiting');
+      // Bring the choice into view inside the picker only; scrollIntoView could move the page.
+      const list = b.parentElement!, r = b.getBoundingClientRect(), l = list.getBoundingClientRect();
+      list.scrollLeft += r.left + r.width / 2 - l.left - l.width / 2;
+      if (r.top < l.top || r.bottom > l.bottom) list.scrollTop += r.top + r.height / 2 - l.top - l.height / 2;
       poster.alt = b.dataset.label!;
       box.classList.remove('live');
       show(`${base}${id}.json`, b.dataset.colors!);

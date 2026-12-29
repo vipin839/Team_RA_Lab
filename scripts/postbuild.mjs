@@ -24,8 +24,13 @@ for (const f of files) {
     // GitHub Pages serves this file at any depth, so links are resolved in the browser.
     const css = (await Promise.all([...html.matchAll(/<link rel="stylesheet" href="\/([^"]+)">/g)].map((m) => readFile(path.join(dist, m[1]), 'utf8')))).join('\n')
       .replace(/@font-face\s*{[^}]*}/g, '');
+    const latin = files.find((x) => /-latin-wght-normal\.[^/]*woff2$/.test(x));
+    const data = async (file, type) => `data:${type};base64,${await readFile(path.join(dist, file), 'base64')}`;
+    const font = `@font-face{font-family:'Schibsted Grotesk Variable';font-weight:400 900;font-display:swap;src:url(${await data(latin, 'font/woff2')}) format('woff2')}`;
+    const icon = await data('favicon.svg', 'image/svg+xml');
     html = html.replace(/<link rel="stylesheet"[^>]*>/g, '').replace(/<script type="module"[^>]*>[\s\S]*?<\/script>/g, '')
-      .replace('</head>', () => `<style>${css}</style></head>`)
+      .replace('</head>', () => `<style>${font}${css}</style></head>`)
+      .replace('href="/favicon.svg"', `href="${icon}"`)
       .replace('<html lang="en">', '<html lang="en" class="no-menu">')
       .replace("document.documentElement.classList.add('js')", '');
     const known = siteUrl ? JSON.stringify(new URL(siteUrl).pathname) : 'null';

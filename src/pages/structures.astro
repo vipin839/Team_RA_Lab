@@ -17,8 +17,8 @@ const paper = (doi: string) => pubs.find((p) => p.doi === doi);
   <section class="explorer" data-stage data-explorer>
     <div class="picker" role="group" aria-label="Choose a structure">
       {structures.map((s, i) => (
-        <button type="button" data-id={s.id.toLowerCase()} data-colors={JSON.stringify(s.colors)} data-label={s.name} aria-label={`${s.id}, ${s.name}`} aria-pressed={i === 0 ? 'true' : 'false'}>
-          <img src={`/img/${s.id.toLowerCase()}.webp`} alt="" width="600" height="600" loading="lazy" />
+        <button type="button" data-id={s.id.toLowerCase()} data-colors={JSON.stringify(s.colors)} data-label={s.name} aria-label={`${s.id} ${s.method.startsWith('Cryo') ? 'Cryo-EM' : 'X-ray'}, ${s.resolution}, ${s.name}`} aria-pressed={i === 0 ? 'true' : 'false'}>
+          <img src={`/img/small/${s.id.toLowerCase()}.webp`} alt="" width="180" height="180" />
           <span><strong>{s.id}</strong><small>{s.method.startsWith('Cryo') ? 'Cryo-EM' : 'X-ray'}, {s.resolution.replace(' ', '\u00a0')}</small></span>
         </button>
       ))}
@@ -29,6 +29,7 @@ const paper = (doi: string) => pubs.find((p) => p.doi === doi);
         <button type="button" data-act="mode" aria-pressed="false">Show backbone only</button>
         <button type="button" data-act="spin">Pause rotation</button>
         <button type="button" data-act="turn">Turn 30°</button>
+        <button type="button" data-act="tilt">Tilt 30°</button>
         <button type="button" data-act="in" aria-label="Zoom in">+</button>
         <button type="button" data-act="out" aria-label="Zoom out">−</button>
       </div>
