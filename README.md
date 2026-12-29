@@ -4,6 +4,8 @@ The website of the Structural Biochemistry Lab (Dr. Ruchi Anand), Department of
 Chemistry, IIT Bombay. It is a static site built with [Astro](https://astro.build).
 There is no server, login or admin panel.
 
+Live design sample: <https://vipin839.github.io/Team_RA_Lab/>
+
 Text, photos and figures come from the lab's current site,
 <https://structuralbioiitb.wixsite.com/ruchianand>. The 3D molecules are drawn from
 Protein Data Bank coordinates.
@@ -30,6 +32,7 @@ Everything people read is in `src/data/`:
 | `team.json` | Principal investigator, members, project students, alumni |
 | `publications.json`, `patents.json` | Papers and patents, newest first |
 | `structures.json` | Molecules, their colours and colour key |
+| `people.ts` | Lets the paper search find members by full name |
 
 **Add a person:** save a square photo, 480 px or larger, as
 `public/photos/first-last.webp`, then add an entry with `"photo": "first-last"` in
@@ -51,6 +54,7 @@ Nothing is published automatically. Choose one way:
 
 - **From this repository:** in Settings, Pages, set Source to "GitHub Actions". Then
   open Actions, "Publish to GitHub Pages", and press "Run workflow".
+  Do this after every change: a push alone does not update the live site.
 - **From the ZIP:** unzip it into the branch or folder that Pages serves. Keep the
   hidden `.nojekyll` file.
 
