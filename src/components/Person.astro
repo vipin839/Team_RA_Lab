@@ -1,0 +1,18 @@
+---
+// One person: a card with a square photo, or a compact row for alumni. Without a
+// photo the space holds the person's initials, so rows stay aligned.
+const { p, row = false, role = false } = Astro.props;
+const initials = p.name.replace(/^Dr\. /, '').split(' ').map((w: string) => w[0]).slice(0, 2).join('');
+const facts = row ? (p.details ?? []) : [p.education && `Education: ${p.education}`, p.research && `Research Area: ${p.research}`].filter(Boolean);
+const H = row ? 'h4' : 'h3';
+---
+<div class:list={['person', { row }]}>
+  {p.photo
+    ? <img src={`/photos/${p.photo}.webp`} alt="" width="480" height="480" loading="lazy" decoding="async" />
+    : <span class="initials" aria-hidden="true">{initials}</span>}
+  <div>
+    <H>{p.name}</H>
+    {role && <p class="role">{p.role}</p>}
+    {facts.map((f: string) => { const m = f.match(/^(Education|Research Area|Moved to|Current Affiliation): (.*)$/); return m ? <p><b>{m[1]}</b> {m[2]}</p> : <p>{f}</p>; })}
+  </div>
+</div>

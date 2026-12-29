@@ -1,0 +1,25 @@
+{
+ "focus": "The core research interest of our group is to gain structural insights of protein in regulation and biosynthesis pathway. Along with crystallography and CryoEM we employ biochemical techniques like electromobility shift assays, isothermal calorimetry, surface plasma resonance (SPR), fluorescence spectroscopy to study protein-protein, protein-DNA/RNA, protein-ligand interactions and to understand mechanism of catalysis in certain enzyme systems.",
+ "sections": [
+  {
+   "name": "Origins of antibiotic resistance",
+   "topics": [
+    "antibiotic-resistance",
+    "gene-regulation"
+   ]
+  },
+  {
+   "name": "Towards understanding new drug targets",
+   "topics": [
+    "purine-biosynthesis",
+    "nucleobase-deaminases"
+   ]
+  },
+  {
+   "name": "Biosensor development against water pollution",
+   "topics": [
+    "biosensors"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ra-lab-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/postbuild.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "structures": "node scripts/fetch-structures.mjs",
+    "stills": "node scripts/render-stills.mjs",
+    "check": "node scripts/check.mjs",
+    "zip": "npm run build && npm run check && node scripts/zip.mjs",
+    "preview:bundle": "node scripts/preview-bundle.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^6.0.1",
+    "astro": "^7.5.4"
+  }
+}

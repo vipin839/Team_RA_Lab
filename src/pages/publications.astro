@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Paper from '../components/Paper.astro';
+import pubs from '../data/publications.json';
+import patents from '../data/patents.json';
+import themes from '../data/themes.json';
+const years = [...new Set(pubs.map((p) => p.year))];
+const topics = [...themes.map((t) => [t.slug, t.name]), ['other', 'Other work']];
+---
+<Base page="publications" title="Publications" description={`${pubs.length} papers from Dr. Ruchi Anand and the Structural Biochemistry Lab, IIT Bombay, searchable by topic, author and journal.`}>
+  <header class="wrap page-head"><h1>Publications</h1></header>
+  <div class="wrap pubs" data-pubs>
+    <form class="filters" role="search">
+      <div><label for="pub-q">Search papers</label><input id="pub-q" name="q" type="search" autocomplete="off" placeholder="Title, author or journal" /></div>
+      <fieldset><legend>Topic</legend>
+        <label><input type="radio" name="topic" value="" checked /><span>All topics</span></label>
+        {topics.map(([v, l]) => <label><input type="radio" name="topic" value={v} /><span>{l}</span></label>)}
+      </fieldset>
+      <p class="count" role="status" data-count>{pubs.length} papers</p>
+    </form>
+    <div class="years">
+      {years.map((y) => (
+        <section class="year" data-year>
+          <h2>{y}</h2>
+          <ol class="papers">{pubs.filter((p) => p.year === y).map((p) => <li data-topic={p.theme}><Paper p={p} /></li>)}</ol>
+        </section>
+      ))}
+      <div class="empty" data-empty hidden><p>No papers match this search.</p><button type="button" class="btn quiet" data-clear>Clear search and topic</button></div>
+    </div>
+  </div>
+  <section class="wrap band split patents">
+    <h2>Patents</h2>
+    <ul class="papers">{patents.map((p) => <li><h3 class="paper-title">{p.title}</h3><p class="paper-authors">{p.inventors}</p><p class="paper-ref">{p.number}</p></li>)}</ul>
+  </section>
+</Base>

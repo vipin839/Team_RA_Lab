@@ -1,0 +1,285 @@
+[
+ {
+  "id": "8WLX",
+  "name": "Crystal structure of P123A_Msd",
+  "organism": "Mycolicibacterium smegmatis",
+  "method": "X-ray crystallography",
+  "resolution": "1.56 Å",
+  "doi": "10.1093/nar/gkaf171",
+  "theme": "nucleobase-deaminases",
+  "key": [
+   [
+    "blue",
+    "Chain A"
+   ],
+   [
+    "amber",
+    "Chain B"
+   ]
+  ],
+  "colors": {
+   "A": "blue",
+   "B": "amber"
+  }
+ },
+ {
+  "id": "8WLW",
+  "name": "Crystal structure of DelP123_Msd in complex with 5-azauracil",
+  "organism": "Mycolicibacterium smegmatis",
+  "method": "X-ray crystallography",
+  "resolution": "1.54 Å",
+  "doi": "10.1093/nar/gkaf171",
+  "theme": "nucleobase-deaminases",
+  "key": [
+   [
+    "green",
+    "Chain A"
+   ],
+   [
+    "violet",
+    "Chain B"
+   ],
+   [
+    "amber",
+    "Chain C"
+   ],
+   [
+    "cyan",
+    "Chain D"
+   ]
+  ],
+  "colors": {
+   "A": "green",
+   "B": "violet",
+   "C": "amber",
+   "D": "cyan"
+  }
+ },
+ {
+  "id": "8WLV",
+  "name": "Crystal structure of P122A_Msd in complex with 5-azauracil",
+  "organism": "Mycolicibacterium smegmatis",
+  "method": "X-ray crystallography",
+  "resolution": "1.96 Å",
+  "doi": "10.1093/nar/gkaf171",
+  "theme": "nucleobase-deaminases",
+  "key": [
+   [
+    "rose",
+    "Chain A"
+   ],
+   [
+    "cyan",
+    "Chain B"
+   ],
+   [
+    "lime",
+    "Chain C"
+   ],
+   [
+    "violet",
+    "Chain D"
+   ]
+  ],
+  "colors": {
+   "A": "rose",
+   "B": "cyan",
+   "C": "lime",
+   "D": "violet"
+  }
+ },
+ {
+  "id": "7V2P",
+  "name": "T. thermophilus 30S ribosome with KsgA, class K5",
+  "organism": "Thermus thermophilus 30S subunit with Bacillus subtilis KsgA",
+  "method": "Cryo-electron microscopy",
+  "resolution": "3.3 Å",
+  "doi": "10.1021/acschembio.1c00732",
+  "theme": "antibiotic-resistance",
+  "coarse": true,
+  "key": [
+   [
+    "ice",
+    "16S ribosomal RNA"
+   ],
+   [
+    "rose",
+    "KsgA"
+   ],
+   [
+    "cycle",
+    "Ribosomal proteins, one colour each"
+   ]
+  ],
+  "colors": {
+   "A": "ice",
+   "U": "rose",
+   "*": "cycle"
+  }
+ },
+ {
+  "id": "7EDZ",
+  "name": "Crystal structure of human PPCS in complex with P-HoPan and AMPPNP",
+  "organism": "Homo sapiens",
+  "method": "X-ray crystallography",
+  "resolution": "1.95 Å",
+  "doi": "10.1021/acschembio.1c00535",
+  "theme": null,
+  "key": [
+   [
+    "orange",
+    "Chain A"
+   ],
+   [
+    "blue",
+    "Chain B"
+   ],
+   [
+    "lime",
+    "Chain C"
+   ],
+   [
+    "violet",
+    "Chain D"
+   ]
+  ],
+  "colors": {
+   "A": "orange",
+   "B": "blue",
+   "C": "lime",
+   "D": "violet"
+  }
+ },
+ {
+  "id": "5XKP",
+  "name": "Crystal structure of Msmeg3575 in complex with 5-azacytosine",
+  "organism": "Mycolicibacterium smegmatis",
+  "method": "X-ray crystallography",
+  "resolution": "3.0 Å",
+  "doi": "10.1021/jacs.7b04967",
+  "theme": "nucleobase-deaminases",
+  "key": [
+   [
+    "violet",
+    "Chain A"
+   ],
+   [
+    "green",
+    "Chain B"
+   ],
+   [
+    "orange",
+    "Chain C"
+   ],
+   [
+    "cyan",
+    "Chain D"
+   ]
+  ],
+  "colors": {
+   "A": "violet",
+   "B": "green",
+   "C": "orange",
+   "D": "cyan"
+  }
+ },
+ {
+  "id": "5XAZ",
+  "name": "Crystal structure of full length native TylP, a TetR regulator from Streptomyces fradiae",
+  "organism": "Streptomyces fradiae",
+  "method": "X-ray crystallography",
+  "resolution": "2.3 Å",
+  "doi": "10.1074/jbc.M117.788000",
+  "theme": "gene-regulation",
+  "key": [
+   [
+    "blue",
+    "Chain A"
+   ],
+   [
+    "amber",
+    "Chain B"
+   ],
+   [
+    "green",
+    "Chain C"
+   ],
+   [
+    "rose",
+    "Chain D"
+   ],
+   [
+    "violet",
+    "Chain E"
+   ],
+   [
+    "cyan",
+    "Chain F"
+   ],
+   [
+    "orange",
+    "Chain G"
+   ],
+   [
+    "lime",
+    "Chain H"
+   ]
+  ],
+  "colors": {
+   "A": "blue",
+   "B": "amber",
+   "C": "green",
+   "D": "rose",
+   "E": "violet",
+   "F": "cyan",
+   "G": "orange",
+   "H": "lime"
+  }
+ },
+ {
+  "id": "6IFX",
+  "name": "Crystal structure of chimeric KsgA with loop 12 from Erm",
+  "organism": "Bacillus subtilis KsgA, engineered",
+  "method": "X-ray crystallography",
+  "resolution": "3.8 Å",
+  "doi": "10.1021/jacs.8b10277",
+  "theme": "antibiotic-resistance",
+  "key": [
+   [
+    "cyan",
+    "Chain A"
+   ],
+   [
+    "rose",
+    "Chain B"
+   ]
+  ],
+  "colors": {
+   "A": "cyan",
+   "B": "rose"
+  }
+ },
+ {
+  "id": "6IFV",
+  "name": "C-terminal truncated KsgA from Bacillus subtilis 168",
+  "organism": "Bacillus subtilis",
+  "method": "X-ray crystallography",
+  "resolution": "3.11 Å",
+  "doi": "10.1021/jacs.8b10277",
+  "theme": "antibiotic-resistance",
+  "key": [
+   [
+    "lime",
+    "Chain A"
+   ],
+   [
+    "violet",
+    "Chain B"
+   ]
+  ],
+  "colors": {
+   "A": "lime",
+   "B": "violet"
+  }
+ }
+]

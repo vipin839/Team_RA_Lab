@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import Out from '../components/Out.astro';
+import site from '../data/site.json';
+---
+<Base page="contact" title="Contact" description="Contact details for the Structural Biochemistry Lab, Department of Chemistry, IIT Bombay.">
+  <header class="wrap page-head"><h1>Contact</h1></header>
+  <section class="wrap contact band">
+    <div>
+      <h2>Email</h2>
+      <a class="mail" href={`mailto:${site.email}`}>{site.email}</a>
+      <button type="button" class="btn quiet" data-copy={site.email}>Copy address</button>
+      <span class="sr" role="status" data-copy-status></span>
+      <dl class="lines">
+        <div><dt>Phone</dt><dd><a href={`tel:+91${site.phone.replace(/\D/g, '').replace(/^0/, '')}`}>{site.phone}</a></dd></div>
+        <div><dt>Fax</dt><dd>{site.fax}</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h2>Address</h2>
+      <address>{site.address.map((l) => <>{l}<br /></>)}</address>
+      <Out href="https://www.google.com/maps/search/?api=1&query=Department+of+Chemistry+IIT+Bombay+Powai+Mumbai">Open in Google Maps</Out>
+      <h2 class="follow">Follow us on</h2>
+      {site.links.slice(0, 1).map((l) => <Out href={l.href}>{l.label}</Out>)}
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,52 @@
+---
+import { sci } from '../scripts/sci';
+import Base from '../layouts/Base.astro';
+import Viewer from '../components/Viewer.astro';
+import Out from '../components/Out.astro';
+import structures from '../data/structures.json';
+import themes from '../data/themes.json';
+import pubs from '../data/publications.json';
+import { BASES, CYCLE } from '../scripts/molecule';
+import { readFileSync } from 'node:fs';
+const first = structures[0];
+const hasLigand = (id: string) => { const d = JSON.parse(readFileSync(`public/data/${id.toLowerCase()}.json`, 'utf8')); return !d.coarse && Buffer.from(d.kind, 'base64').includes(5); };
+const paper = (doi: string) => pubs.find((p) => p.doi === doi);
+---
+<Base page="structures" title="Structures" description="Protein structures determined by the Structural Biochemistry Lab, IIT Bombay, shown in interactive 3D from Protein Data Bank coordinates.">
+  <header class="wrap page-head compact"><h1>Structures</h1><p class="lead">Pick a structure, then drag to turn it. Each chain has its own colour.</p></header>
+  <section class="explorer" data-stage data-explorer>
+    <div class="picker" role="group" aria-label="Choose a structure">
+      {structures.map((s, i) => (
+        <button type="button" data-id={s.id.toLowerCase()} data-colors={JSON.stringify(s.colors)} data-label={s.name} aria-label={`${s.id}, ${s.name}`} aria-pressed={i === 0 ? 'true' : 'false'}>
+          <img src={`/img/${s.id.toLowerCase()}.webp`} alt="" width="600" height="600" loading="lazy" />
+          <span><strong>{s.id}</strong><small>{s.method.startsWith('Cryo') ? 'Cryo-EM' : 'X-ray'}, {s.resolution.replace(' ', '\u00a0')}</small></span>
+        </button>
+      ))}
+    </div>
+    <div class="ex-stage">
+      <Viewer s={first} label={first.name} />
+      <div class="stage-controls">
+        <button type="button" data-act="mode" aria-pressed="false">Show backbone only</button>
+        <button type="button" data-act="spin">Pause rotation</button>
+        <button type="button" data-act="turn">Turn 30°</button>
+        <button type="button" data-act="in" aria-label="Zoom in">+</button>
+        <button type="button" data-act="out" aria-label="Zoom out">−</button>
+      </div>
+    </div>
+    <div class="ex-info" aria-live="polite">
+      {structures.map((s, i) => { const p = paper(s.doi); return (
+        <article data-info={s.id.toLowerCase()} hidden={i > 0}>
+          <h2 set:html={sci(s.name)} />
+          <ul class="key">{s.key.map(([c, l]) => <li><i style={c === 'cycle' ? `background: conic-gradient(${CYCLE.map((n, i) => `${BASES[n]} ${i * 100 / CYCLE.length}% ${(i + 1) * 100 / CYCLE.length}%`).join(',')})` : `background:${BASES[c]}`}></i>{l}</li>)}{hasLigand(s.id) && <li><i style={`background:${BASES.ligand}`}></i>Bound molecules and metal ions</li>}</ul>
+          <dl>
+            <div><dt>PDB entry</dt><dd><Out href={`https://www.rcsb.org/structure/${s.id}`}>{s.id}</Out></dd></div>
+            <div><dt>Source</dt><dd><Fragment set:html={sci(s.organism)} /></dd></div>
+            <div><dt>Method</dt><dd>{s.method}, {s.resolution}</dd></div>
+            {p && <div><dt>Paper</dt><dd><Out href={`https://doi.org/${s.doi}`}>{p.journal} ({p.year})</Out></dd></div>}
+            {s.theme && <div><dt>Topic</dt><dd><a href={`/research/#${s.theme}`}>{themes.find((t) => t.slug === s.theme)!.name}</a></dd></div>}
+          </dl>
+        </article>
+      ); })}
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,660 @@
+[
+ {
+  "year": 2026,
+  "theme": "antibiotic-resistance",
+  "title": "Cryo-EM structure of the 50S ribosomal subunit from the phytopathogen Xanthomonas citri pv. glycines",
+  "authors": "Sengupta S, Tripathi J, Bandyopadhyay N, Gautam S, Anand R",
+  "journal": "ACS Omega",
+  "ref": "11(36), 54424–54433",
+  "doi": "10.1021/acsomega.6c06206",
+  "pmid": "42757233",
+  "pmc": "PMC13584772"
+ },
+ {
+  "year": 2026,
+  "theme": "antibiotic-resistance",
+  "title": "Allosteric inhibitors of erythromycin resistance methyltransferase reverse antibiotic resistance",
+  "authors": "Sahu D, Badgujar LL, Yadav D, Dahm GC, Rentmeister A, Pradeepkumar PI, Anand R",
+  "journal": "Journal of Medicinal Chemistry",
+  "ref": "69(17), 20719–20733",
+  "doi": "10.1021/acs.jmedchem.6c01480",
+  "pmid": "42720463"
+ },
+ {
+  "year": 2026,
+  "theme": "antibiotic-resistance",
+  "title": "Dynamic basis for substrate recognition in a precursor ribosome by erythromycin resistance methyltransferase",
+  "authors": "Mukherjee R, Sengupta S, Risbud A, Anand R, Chowdhury A",
+  "journal": "Journal of Chemical Sciences",
+  "ref": "138, 103",
+  "doi": "10.1007/s12039-026-02553-4"
+ },
+ {
+  "year": 2026,
+  "theme": "antibiotic-resistance",
+  "title": "Liposome-based delivery of DNA aptamers to inhibit erythromycin methyltransferase-mediated antibiotic resistance",
+  "authors": "Patra S, Sahu D, Badgujar LL, Pradeepkumar PI, Anand R",
+  "journal": "Chemical Communications",
+  "ref": "62(13), 4050–4053",
+  "doi": "10.1039/d5cc06813d",
+  "pmid": "41626862"
+ },
+ {
+  "year": 2026,
+  "theme": "antibiotic-resistance",
+  "title": "DNA aptamers mediated inhibition of pathogenic Erm42 enzyme involved in antimicrobial resistance",
+  "authors": "Badgujar LL, Sahu D, Anand R, Pradeepkumar PI",
+  "journal": "ACS Infectious Diseases",
+  "ref": "12(1), 212–223",
+  "doi": "10.1021/acsinfecdis.5c00756",
+  "pmid": "41460919"
+ },
+ {
+  "year": 2025,
+  "theme": "antibiotic-resistance",
+  "title": "Mechanistic insights into 50S precursor recognition and targeting by erythromycin resistance methyltransferase",
+  "authors": "Sengupta S, Mukherjee R, Pilsl M, Bagale S, Adhikary AD, Borkar AN, Pradeepkumar PI, Engel C, Chowdhury A, Kaushal PS, Anand R",
+  "journal": "Science Advances",
+  "ref": "11(48), eaea1545",
+  "doi": "10.1126/sciadv.aea1545",
+  "pmid": "41296849",
+  "pmc": "PMC12652253"
+ },
+ {
+  "year": 2025,
+  "theme": "nucleobase-deaminases",
+  "title": "Mechanism of conformational selection of tRNA-Arg2 by bacterial deaminase TadA",
+  "authors": "Mariam J, Porathoor S, Anand R",
+  "journal": "Biochemistry",
+  "ref": "64(7), 1530–1540",
+  "doi": "10.1021/acs.biochem.4c00649",
+  "pmid": "40074666"
+ },
+ {
+  "year": 2025,
+  "theme": "nucleobase-deaminases",
+  "title": "Mechanism of deamination by mycobacterial deaminase selectively targeting mutagenic bases",
+  "authors": "Porathoor S, Choudhury AR, Chakrabarti R, Anand R",
+  "journal": "Nucleic Acids Research",
+  "ref": "53(6), gkaf171",
+  "doi": "10.1093/nar/gkaf171",
+  "pmid": "40173018",
+  "pmc": "PMC11963756"
+ },
+ {
+  "year": 2025,
+  "theme": "purine-biosynthesis",
+  "title": "Substrate-induced dynamic regulation of the catalytic loop in assisting allosteric communication in formylglycinamidine synthetase",
+  "authors": "Singh S, Kistwal T, Datta A, Anand R",
+  "journal": "Journal of Physical Chemistry Letters",
+  "ref": "16(6), 1582–1589",
+  "doi": "10.1021/acs.jpclett.4c03172",
+  "pmid": "39904913"
+ },
+ {
+  "year": 2024,
+  "theme": "other",
+  "title": "Cryo-EM research in India",
+  "authors": "Shukla AK, Banerjee M, Singh AK, Penmatsa A, Dutta S, Anand R, Sirajuddin M, Srivastava SS",
+  "journal": "Structure",
+  "ref": "32(2), 113–119",
+  "doi": "10.1016/j.str.2024.01.002",
+  "pmid": "38306986"
+ },
+ {
+  "year": 2024,
+  "theme": "biosensors",
+  "title": "Biosensing of multiple aromatic xenobiotics in water by in-house fabricated prototype device",
+  "authors": "Sahu S, Ramachandran S, Bandyopadhyaya R, Anand R",
+  "journal": "Biosensors and Bioelectronics",
+  "ref": "250, 116077",
+  "doi": "10.1016/j.bios.2024.116077",
+  "pmid": "38308941"
+ },
+ {
+  "year": 2024,
+  "theme": "biosensors",
+  "title": "Ultrasensitive detection of aromatic water pollutants through protein immobilization driven organic electrochemical transistors",
+  "authors": "Sahu S, Kumar L, Das S, Gupta D, Anand R",
+  "journal": "Chemical Science",
+  "ref": "15(2), 710–719",
+  "doi": "10.1039/d3sc03509c",
+  "pmid": "38179533",
+  "pmc": "PMC10762727"
+ },
+ {
+  "year": 2023,
+  "theme": "biosensors",
+  "title": "Identifying selectivity filters in protein biosensor for ligand screening",
+  "authors": "Sahil M, Singh J, Sahu S, Pal SK, Yadav A, Anand R, Mondal J",
+  "journal": "JACS Au",
+  "ref": "3(10), 2800–2812",
+  "doi": "10.1021/jacsau.3c00374",
+  "pmid": "37885591",
+  "pmc": "PMC10598577"
+ },
+ {
+  "year": 2023,
+  "theme": "biosensors",
+  "title": "Porous silica nanospheres: a nanoplatform towards protein immobilization and cogent design of biosensors for aromatic water pollutant detection",
+  "authors": "Das S, Sahu S, Bandyopadhyaya R, Anand R",
+  "journal": "Environmental Science: Nano",
+  "ref": "",
+  "doi": "10.1039/d3en00217a"
+ },
+ {
+  "year": 2023,
+  "theme": "purine-biosynthesis",
+  "title": "Diverse strategies adopted by nature for regulating purine biosynthesis via fine-tuning of purine metabolic enzymes",
+  "authors": "Singh S, Anand R",
+  "journal": "Current Opinion in Chemical Biology",
+  "ref": "73, 102261",
+  "doi": "10.1016/j.cbpa.2022.102261",
+  "pmid": "36682088"
+ },
+ {
+  "year": 2022,
+  "theme": "biosensors",
+  "title": "Phenol sensing in nature is modulated via a conformational switch governed by dynamic allostery",
+  "authors": "Singh J, Sahil M, Ray S, Dcosta C, Panjikar S, Krishnamoorthy G, Mondal J, Anand R",
+  "journal": "Journal of Biological Chemistry",
+  "ref": "298(10), 102399",
+  "doi": "10.1016/j.jbc.2022.102399",
+  "pmid": "35988639",
+  "pmc": "PMC9556785"
+ },
+ {
+  "year": 2022,
+  "theme": "biosensors",
+  "title": "Cooperativity in ATP hydrolysis by MopR is modulated by its signal reception domain and by its protein and phenol concentrations",
+  "authors": "Singh J, Anand R, Horovitz A",
+  "journal": "Journal of Bacteriology",
+  "ref": "204(8), e0017922",
+  "doi": "10.1128/jb.00179-22",
+  "pmid": "35862728",
+  "pmc": "PMC9380524"
+ },
+ {
+  "year": 2022,
+  "theme": "antibiotic-resistance",
+  "title": "Identification of allosteric hotspots regulating the ribosomal RNA binding by antibiotic resistance-conferring Erm methyltransferases",
+  "authors": "Bhujbalrao R, Gavvala K, Singh RK, Singh J, Boudier C, Chakrabarti S, Patwari GN, Mély Y, Anand R",
+  "journal": "Journal of Biological Chemistry",
+  "ref": "298(8), 102208",
+  "doi": "10.1016/j.jbc.2022.102208",
+  "pmid": "35772496",
+  "pmc": "PMC9386465"
+ },
+ {
+  "year": 2022,
+  "theme": "antibiotic-resistance",
+  "title": "Decoding the mechanism of specific RNA targeting by ribosomal methyltransferases",
+  "authors": "Singh J, Raina R, Vinothkumar KR, Anand R",
+  "journal": "ACS Chemical Biology",
+  "ref": "17(4), 829–839",
+  "doi": "10.1021/acschembio.1c00732",
+  "pmid": "35316014",
+  "pmc": "PMC7617139"
+ },
+ {
+  "year": 2022,
+  "theme": "purine-biosynthesis",
+  "title": "Mechanism of coordinated gating and signal transduction in purine biosynthetic enzyme formylglycinamidine synthetase",
+  "authors": "Sharma N, Singh S, Tanwar AS, Mondal J, Anand R",
+  "journal": "ACS Catalysis",
+  "ref": "12(3), 1930–1944",
+  "doi": "10.1021/acscatal.1c05521"
+ },
+ {
+  "year": 2022,
+  "theme": "biosensors",
+  "title": "Harnessing the potential of biological recognition elements for water pollution monitoring",
+  "authors": "Sahu S, Roy R, Anand R",
+  "journal": "ACS Sensors",
+  "ref": "7(3), 704–715",
+  "doi": "10.1021/acssensors.1c02579",
+  "pmid": "35275620"
+ },
+ {
+  "year": 2022,
+  "theme": "biosensors",
+  "title": "Strategies for development of protein-based biosensors for detecting aromatic xenobiotics in water (book chapter)",
+  "authors": "Sahu S, Anand R",
+  "journal": "The World Scientific Reference of Water Science",
+  "ref": "Volume 1",
+  "doi": "",
+  "url": "https://www.worldscientific.com/worldscibooks/10.1142/12514-vol1"
+ },
+ {
+  "year": 2021,
+  "theme": "purine-biosynthesis",
+  "title": "Tunnel architectures in enzyme systems that transport gaseous substrates",
+  "authors": "Singh S, Anand R",
+  "journal": "ACS Omega",
+  "ref": "6(49), 33274–33283",
+  "doi": "10.1021/acsomega.1c05430",
+  "pmid": "34926879",
+  "pmc": "PMC8674909"
+ },
+ {
+  "year": 2021,
+  "theme": "other",
+  "title": "The coenzyme A level modulator hopantenate (HoPan) inhibits phosphopantotenoylcysteine synthetase activity",
+  "authors": "Mostert KJ, Sharma N, van der Zwaag M, Staats R, Koekemoer L, Anand R, Sibon OCM, Strauss E",
+  "journal": "ACS Chemical Biology",
+  "ref": "16(11), 2401–2414",
+  "doi": "10.1021/acschembio.1c00535",
+  "pmid": "34582681",
+  "pmc": "PMC8726015"
+ },
+ {
+  "year": 2021,
+  "theme": "nucleobase-deaminases",
+  "title": "Structure guided mutagenesis reveals the substrate determinants of guanine deaminase",
+  "authors": "Singh J, Gaded V, Bitra A, Anand R",
+  "journal": "Journal of Structural Biology",
+  "ref": "213(3), 107747",
+  "doi": "10.1016/j.jsb.2021.107747",
+  "pmid": "34010666"
+ },
+ {
+  "year": 2021,
+  "theme": "nucleobase-deaminases",
+  "title": "Insights into the dual shuttle catalytic mechanism of guanine deaminase",
+  "authors": "Sen A, Gaded V, Jayapal P, Rajaraman G, Anand R",
+  "journal": "Journal of Physical Chemistry B",
+  "ref": "125(31), 8814–8826",
+  "doi": "10.1021/acs.jpcb.1c06127",
+  "pmid": "34324362"
+ },
+ {
+  "year": 2021,
+  "theme": "nucleobase-deaminases",
+  "title": "Deciphering protein microenvironment by using a cysteine specific switch-ON fluorescent probe",
+  "authors": "Mariam J, Hoskere Ashoka A, Gaded V, Ali F, Malvi H, Das A, Anand R",
+  "journal": "Organic & Biomolecular Chemistry",
+  "ref": "19(23), 5161–5168",
+  "doi": "10.1039/d1ob00698c",
+  "pmid": "34037063"
+ },
+ {
+  "year": 2021,
+  "theme": "biosensors",
+  "title": "Tunable multiplexed whole-cell biosensors as environmental diagnostics for ppb-level detection of aromatic pollutants",
+  "authors": "Roy R, Ray S, Chowdhury A, Anand R",
+  "journal": "ACS Sensors",
+  "ref": "6(5), 1933–1939",
+  "doi": "10.1021/acssensors.1c00329",
+  "pmid": "33973468"
+ },
+ {
+  "year": 2020,
+  "theme": "purine-biosynthesis",
+  "title": "Role of allosteric switches and adaptor domains in long-distance cross-talk and transient tunnel formation",
+  "authors": "Sharma N, Ahalawat N, Sandhu P, Strauss E, Mondal J, Anand R",
+  "journal": "Science Advances",
+  "ref": "6(14), eaay7919",
+  "doi": "10.1126/sciadv.aay7919",
+  "pmid": "32284973",
+  "pmc": "PMC7124931"
+ },
+ {
+  "year": 2020,
+  "theme": "other",
+  "title": "Structural basis for differentiation between two classes of thiolase: degradative vs biosynthetic thiolase",
+  "authors": "Bhaskar S, Steer DL, Anand R, Panjikar S",
+  "journal": "Journal of Structural Biology: X",
+  "ref": "4, 100018",
+  "doi": "10.1016/j.yjsbx.2019.100018",
+  "pmid": "32647822",
+  "pmc": "PMC7337054"
+ },
+ {
+  "year": 2019,
+  "theme": "gene-regulation",
+  "title": "Use of 6-methylisoxanthopterin, a fluorescent guanine analog, to probe Fob1-mediated dynamics at the stalling fork barrier DNA sequences",
+  "authors": "Mariam J, Krishnamoorthy G, Anand R",
+  "journal": "Chemistry – An Asian Journal",
+  "ref": "14(24), 4760–4766",
+  "doi": "10.1002/asia.201901061",
+  "pmid": "31647188"
+ },
+ {
+  "year": 2019,
+  "theme": "antibiotic-resistance",
+  "title": "Deciphering determinants in ribosomal methyltransferases that confer antimicrobial resistance",
+  "authors": "Bhujbalrao R, Anand R",
+  "journal": "Journal of the American Chemical Society",
+  "ref": "141(4), 1425–1429",
+  "doi": "10.1021/jacs.8b10277",
+  "pmid": "30624914"
+ },
+ {
+  "year": 2018,
+  "theme": "biosensors",
+  "title": "Design of protein-based biosensors for selective detection of benzene groups of pollutants",
+  "authors": "Ray S, Panjikar S, Anand R",
+  "journal": "ACS Sensors",
+  "ref": "3(9), 1632–1638",
+  "doi": "10.1021/acssensors.8b00190",
+  "pmid": "30084640"
+ },
+ {
+  "year": 2018,
+  "theme": "biosensors",
+  "title": "Design of ultrasensitive protein biosensor strips for selective detection of aromatic contaminants in environmental wastewater",
+  "authors": "Ray S, Senapati T, Sahu S, Bandyopadhyaya R, Anand R",
+  "journal": "Analytical Chemistry",
+  "ref": "90(15), 8960–8968",
+  "doi": "10.1021/acs.analchem.8b01130",
+  "pmid": "30004219"
+ },
+ {
+  "year": 2018,
+  "theme": "nucleobase-deaminases",
+  "title": "Nucleobase deaminases: a potential enzyme system for new therapies",
+  "authors": "Gaded V, Anand R",
+  "journal": "RSC Advances",
+  "ref": "8(42), 23567–23577",
+  "doi": "10.1039/c8ra04112a",
+  "pmid": "35540270",
+  "pmc": "PMC9081823"
+ },
+ {
+  "year": 2018,
+  "theme": "gene-regulation",
+  "title": "Fluorescence quenching studies of γ-butyrolactone-binding protein (CprB) from Streptomyces coelicolor A3(2) (methods chapter)",
+  "authors": "Mariam J, Anand R",
+  "journal": "Methods in Molecular Biology",
+  "ref": "1673, 131–143",
+  "doi": "10.1007/978-1-4939-7309-5_11",
+  "pmid": "29130170"
+ },
+ {
+  "year": 2017,
+  "theme": "gene-regulation",
+  "title": "Site-specific fluorescence dynamics to probe polar arrest by Fob1 in replication fork barrier sequences",
+  "authors": "Biswas A, Mariam J, Kombrabail M, Narayan S, Krishnamoorthy G, Anand R",
+  "journal": "ACS Omega",
+  "ref": "2(10), 7389–7399",
+  "doi": "10.1021/acsomega.7b01117",
+  "pmid": "30023550",
+  "pmc": "PMC6045349"
+ },
+ {
+  "year": 2017,
+  "theme": "gene-regulation",
+  "title": "Functional insights into the mode of DNA and ligand binding of the TetR family regulator TylP from Streptomyces fradiae",
+  "authors": "Ray S, Maitra A, Biswas A, Panjikar S, Mondal J, Anand R",
+  "journal": "Journal of Biological Chemistry",
+  "ref": "292(37), 15301–15311",
+  "doi": "10.1074/jbc.M117.788000",
+  "pmid": "28739805",
+  "pmc": "PMC5602390"
+ },
+ {
+  "year": 2017,
+  "theme": "nucleobase-deaminases",
+  "title": "Selective deamination of mutagens by a mycobacterial enzyme",
+  "authors": "Gaded V, Anand R",
+  "journal": "Journal of the American Chemical Society",
+  "ref": "139(31), 10762–10768",
+  "doi": "10.1021/jacs.7b04967",
+  "pmid": "28708393"
+ },
+ {
+  "year": 2017,
+  "theme": "gene-regulation",
+  "title": "Structural and dynamics studies of the TetR family protein, CprB from Streptomyces coelicolor in complex with its biological operator sequence",
+  "authors": "Bhukya H, Jana AK, Sengupta N, Anand R",
+  "journal": "Journal of Structural Biology",
+  "ref": "198(2), 134–146",
+  "doi": "10.1016/j.jsb.2017.03.006",
+  "pmid": "28343010"
+ },
+ {
+  "year": 2017,
+  "theme": "gene-regulation",
+  "title": "TetR regulators: a structural and functional perspective",
+  "authors": "Bhukya H, Anand R",
+  "journal": "Journal of the Indian Institute of Science",
+  "ref": "97, 245",
+  "doi": "10.1007/s41745-017-0025-5"
+ },
+ {
+  "year": 2017,
+  "theme": "biosensors",
+  "title": "Structure guided design of protein biosensors for phenolic pollutants",
+  "authors": "Ray S, Panjikar S, Anand R",
+  "journal": "ACS Sensors",
+  "ref": "2(3), 411–418",
+  "doi": "10.1021/acssensors.6b00843",
+  "pmid": "28723202"
+ },
+ {
+  "year": 2017,
+  "theme": "other",
+  "title": "Rassf proteins as modulators of Mst1 kinase activity",
+  "authors": "Bitra A, Sistla S, Mariam J, Malvi H, Anand R",
+  "journal": "Scientific Reports",
+  "ref": "7, 45020",
+  "doi": "10.1038/srep45020",
+  "pmid": "28327630",
+  "pmc": "PMC5361201"
+ },
+ {
+  "year": 2016,
+  "theme": "biosensors",
+  "title": "Structural basis of selective aromatic pollutant sensing by the effector binding domain of MopR, an NtrC family transcriptional regulator",
+  "authors": "Ray S, Gunzburg MJ, Wilce M, Panjikar S, Anand R",
+  "journal": "ACS Chemical Biology",
+  "ref": "11(8), 2357–2365",
+  "doi": "10.1021/acschembio.6b00020",
+  "pmid": "27362503"
+ },
+ {
+  "year": 2015,
+  "theme": "gene-regulation",
+  "title": "Mode of DNA binding with γ-butyrolactone receptor protein CprB from Streptomyces coelicolor revealed by site-specific fluorescence dynamics",
+  "authors": "Biswas A, Narayan S, Kallianpur MV, Krishnamoorthy G, Anand R",
+  "journal": "Biochimica et Biophysica Acta",
+  "ref": "1850(11), 2283–2292",
+  "doi": "10.1016/j.bbagen.2015.08.008",
+  "pmid": "26278022"
+ },
+ {
+  "year": 2015,
+  "theme": "purine-biosynthesis",
+  "title": "Determination of the formylglycinamide ribonucleotide amidotransferase ammonia pathway by combining 3D-RISM theory with experiment",
+  "authors": "Tanwar AS, Sindhikara DJ, Hirata F, Anand R",
+  "journal": "ACS Chemical Biology",
+  "ref": "10(3), 698–704",
+  "doi": "10.1021/cb501015r",
+  "pmid": "25551173"
+ },
+ {
+  "year": 2014,
+  "theme": "gene-regulation",
+  "title": "Structural and functional basis of transcriptional regulation by TetR family protein CprB from S. coelicolor A3(2)",
+  "authors": "Bhukya H, Bhujbalrao R, Bitra A, Anand R",
+  "journal": "Nucleic Acids Research",
+  "ref": "42(15), 10122–10133",
+  "doi": "10.1093/nar/gku587",
+  "pmid": "25092919",
+  "pmc": "PMC4150764"
+ },
+ {
+  "year": 2014,
+  "theme": "gene-regulation",
+  "title": "Fluorescence quenching studies of γ-butyrolactone binding protein (CprB) from Streptomyces coelicolor A3(2)",
+  "authors": "Biswas A, Swarnkar RK, Hussain B, Sahoo SK, Pradeepkumar PI, Patwari GN, Anand R",
+  "journal": "Journal of Physical Chemistry B",
+  "ref": "118(34), 10035–10042",
+  "doi": "10.1021/jp503589h",
+  "pmid": "25075976"
+ },
+ {
+  "year": 2013,
+  "theme": "purine-biosynthesis",
+  "title": "Importance of hydrophobic cavities in allosteric regulation of formylglycinamide synthetase: insight from xenon trapping and statistical coupling analysis",
+  "authors": "Tanwar AS, Goyal VD, Choudhary D, Panjikar S, Anand R",
+  "journal": "PLoS ONE",
+  "ref": "8(11), e77781",
+  "doi": "10.1371/journal.pone.0077781",
+  "pmid": "24223728",
+  "pmc": "PMC3815217"
+ },
+ {
+  "year": 2013,
+  "theme": "other",
+  "title": "Diversity oriented approach to triazole based peptidomimetics as mammalian sterile 20 kinase inhibitors",
+  "authors": "Kotha S, Goyal D, Bitra A, Thota N, Kruger G, Anand R",
+  "journal": "RSC Advances",
+  "ref": "3, 24447–24454",
+  "doi": "10.1039/c3ra44318c"
+ },
+ {
+  "year": 2013,
+  "theme": "nucleobase-deaminases",
+  "title": "Structural basis of the substrate specificity of cytidine deaminase superfamily guanine deaminase",
+  "authors": "Bitra A, Biswas A, Anand R",
+  "journal": "Biochemistry",
+  "ref": "52(45), 8106–8114",
+  "doi": "10.1021/bi400818e",
+  "pmid": "24083949"
+ },
+ {
+  "year": 2013,
+  "theme": "nucleobase-deaminases",
+  "title": "Identification of function and mechanistic insights of guanine deaminase from Nitrosomonas europaea: role of the C-terminal loop in catalysis",
+  "authors": "Bitra A, Hussain B, Tanwar AS, Anand R",
+  "journal": "Biochemistry",
+  "ref": "52(20), 3512–3522",
+  "doi": "10.1021/bi400068g",
+  "pmid": "23557066"
+ },
+ {
+  "year": 2012,
+  "theme": "purine-biosynthesis",
+  "title": "Formylglycinamide ribonucleotide amidotransferase from Salmonella typhimurium: role of ATP complexation and the glutaminase domain in catalytic coupling",
+  "authors": "Tanwar AS, Morar M, Panjikar S, Anand R",
+  "journal": "Acta Crystallographica Section D",
+  "ref": "68(6), 627–636",
+  "doi": "10.1107/S0907444912006543",
+  "pmid": "22683785"
+ },
+ {
+  "year": 2009,
+  "theme": "other",
+  "title": "Toward the development of a potent and selective organoruthenium mammalian sterile 20 kinase inhibitor",
+  "authors": "Anand R, Maksimoska J, Pagano N, Wong EY, Gimotty PA, Diamond SL, Meggers E, Marmorstein R",
+  "journal": "Journal of Medicinal Chemistry",
+  "ref": "52(6), 1602–1611",
+  "doi": "10.1021/jm8005806",
+  "pmid": "19226137",
+  "pmc": "PMC2708071"
+ },
+ {
+  "year": 2008,
+  "theme": "other",
+  "title": "Structural basis for DNA recognition by FoxO1 and its regulation by posttranslational modification",
+  "authors": "Brent MM, Anand R, Marmorstein R",
+  "journal": "Structure",
+  "ref": "16(9), 1407–1416",
+  "doi": "10.1016/j.str.2008.06.013",
+  "pmid": "18786403",
+  "pmc": "PMC2597217"
+ },
+ {
+  "year": 2008,
+  "theme": "other",
+  "title": "Biochemical analysis of MST1 kinase: elucidation of a C-terminal regulatory region",
+  "authors": "Anand R, Kim AY, Brent M, Marmorstein R",
+  "journal": "Biochemistry",
+  "ref": "47(25), 6719–6726",
+  "doi": "10.1021/bi800309m",
+  "pmid": "18510339",
+  "pmc": "PMC2844906"
+ },
+ {
+  "year": 2007,
+  "theme": "other",
+  "title": "Structure and mechanism of lysine-specific demethylase enzymes",
+  "authors": "Anand R, Marmorstein R",
+  "journal": "Journal of Biological Chemistry",
+  "ref": "282(49), 35425–35429",
+  "doi": "10.1074/jbc.R700027200",
+  "pmid": "17897944"
+ },
+ {
+  "year": 2006,
+  "theme": "purine-biosynthesis",
+  "title": "Complexed structures of formylglycinamide ribonucleotide amidotransferase from Thermotoga maritima describe a novel ATP binding protein superfamily",
+  "authors": "Morar M, Anand R, Hoskins AA, Stubbe J, Ealick SE",
+  "journal": "Biochemistry",
+  "ref": "45(50), 14880–14895",
+  "doi": "10.1021/bi061591u",
+  "pmid": "17154526",
+  "pmc": "PMC2527724"
+ },
+ {
+  "year": 2004,
+  "theme": "purine-biosynthesis",
+  "title": "A model for the Bacillus subtilis formylglycinamide ribonucleotide amidotransferase multiprotein complex",
+  "authors": "Anand R, Hoskins AA, Bennett EM, Sintchak MD, Stubbe J, Ealick SE",
+  "journal": "Biochemistry",
+  "ref": "43(32), 10343–10352",
+  "doi": "10.1021/bi0491292",
+  "pmid": "15301532"
+ },
+ {
+  "year": 2004,
+  "theme": "purine-biosynthesis",
+  "title": "Domain organization of Salmonella typhimurium formylglycinamide ribonucleotide amidotransferase revealed by X-ray crystallography",
+  "authors": "Anand R, Hoskins AA, Stubbe J, Ealick SE",
+  "journal": "Biochemistry",
+  "ref": "43(32), 10328–10342",
+  "doi": "10.1021/bi0491301",
+  "pmid": "15301531"
+ },
+ {
+  "year": 2004,
+  "theme": "purine-biosynthesis",
+  "title": "The formylglycinamide ribonucleotide amidotransferase complex from Bacillus subtilis: metabolite-mediated complex formation",
+  "authors": "Hoskins AA, Anand R, Ealick SE, Stubbe J",
+  "journal": "Biochemistry",
+  "ref": "43(32), 10314–10327",
+  "doi": "10.1021/bi049127h",
+  "pmid": "15301530"
+ },
+ {
+  "year": 2004,
+  "theme": "purine-biosynthesis",
+  "title": "Structures of purine 2′-deoxyribosyltransferase, substrate complexes, and the ribosylated enzyme intermediate at 2.0 Å resolution",
+  "authors": "Anand R, Kaminski PA, Ealick SE",
+  "journal": "Biochemistry",
+  "ref": "43(9), 2384–2393",
+  "doi": "10.1021/bi035723k",
+  "pmid": "14992575"
+ },
+ {
+  "year": 2003,
+  "theme": "other",
+  "title": "Designer gene therapy using an Escherichia coli purine nucleoside phosphorylase/prodrug system",
+  "authors": "Bennett EM, Anand R, Allan PW, Hassan AE, Hong JS, Levasseur DN, McPherson DT, Parker WB, Secrist JA, Sorscher EJ, Townes TM, Waud WR, Ealick SE",
+  "journal": "Chemistry & Biology",
+  "ref": "10(12), 1173–1181",
+  "doi": "10.1016/j.chembiol.2003.11.008",
+  "pmid": "14700625"
+ },
+ {
+  "year": 2002,
+  "theme": "other",
+  "title": "Structure of oxalate decarboxylase from Bacillus subtilis at 1.75 Å resolution",
+  "authors": "Anand R, Dorrestein PC, Kinsland C, Begley TP, Ealick SE",
+  "journal": "Biochemistry",
+  "ref": "41(24), 7659–7669",
+  "doi": "10.1021/bi0200965",
+  "pmid": "12056897"
+ }
+]

@@ -1,0 +1,8 @@
+---
+// A research figure, with its real size read at build time so nothing shifts on load.
+import sharp from 'sharp';
+import path from 'node:path';
+const { slug, alt, scroll = false } = Astro.props;
+const { width, height } = await sharp(path.resolve('public/figures', `${slug}.webp`)).metadata();
+---
+<div class="figure" tabindex={scroll ? 0 : undefined} role={scroll ? 'group' : undefined} aria-label={scroll ? 'Research figure' : undefined}><img src={`/figures/${slug}.webp`} alt={alt} width={width} height={height} loading="lazy" /></div>

@@ -1,0 +1,387 @@
+{
+ "pi": {
+  "name": "Dr. Ruchi Anand",
+  "role": "Principal Investigator",
+  "photo": "ruchi-anand",
+  "education": [
+   "Ph.D. from Department of Chemistry and Chemical Biology, Cornell University, USA",
+   "Masters from Department of Chemistry, IIT Kanpur, India"
+  ],
+  "experience": [
+   "Postdoctoral Scientist at the University of Pennsylvania, USA",
+   "Howard Hughes Postdoctoral Research Scientist, Memorial Sloan Kettering Cancer Center, USA."
+  ],
+  "cv": "https://d2bcdfa4-67ea-426c-9ae1-20ad40e91ea9.filesusr.com/ugd/0e465d_340e1afb0de948819cc4d7571bc661a0.pdf"
+ },
+ "groups": [
+  {
+   "name": "Post Doctoral Fellows",
+   "people": [
+    {
+     "name": "Dr. Neha Pandey",
+     "role": "Post Doctoral Fellow",
+     "photo": "neha-pandey",
+     "education": "PhD from Bhabha Atomic Research Center",
+     "research": "Molecular biology, Microbiology, CRISPR Biology"
+    },
+    {
+     "name": "Dr. Swagata Patra",
+     "role": "Post Doctoral Fellow",
+     "photo": "swagata-patra",
+     "education": "Ph.D in Chemistry, IIT Kharagpur",
+     "research": "Efficient Drug Delivery System"
+    }
+   ]
+  },
+  {
+   "name": "PhD Students",
+   "people": [
+    {
+     "name": "Bhawna Mishra",
+     "role": "PhD Student",
+     "photo": "bhawna-mishra",
+     "education": "M.Sc in Chemistry, IIT Jodhpur",
+     "research": "Understanding the mechanism of sensing and ATPase regulation of NtrC Family"
+    },
+    {
+     "name": "Amrita Suresh",
+     "role": "PhD Student",
+     "photo": "amrita-suresh",
+     "education": "M.Sc in Biotechnology, St. Xavier's College, Mumbai",
+     "research": "Understanding the mechanism of antibiotic resistance cause to ribosomal modifications"
+    },
+    {
+     "name": "Saeedur Rahman",
+     "role": "PhD Student",
+     "photo": "saeedur-rahman",
+     "education": "M.Sc in Biotechnology, Aligarh Muslim University",
+     "research": "Structural and Biochemical studies of antibiotic resistance conferring ribosomal methyltransferases"
+    },
+    {
+     "name": "Simran Yadav",
+     "role": "PhD Student",
+     "photo": "simran-yadav",
+     "education": "M.Sc in Chemistry, Malaviya National Institute of Technology, Jaipur"
+    },
+    {
+     "name": "Arijit Das Adhikary",
+     "role": "PhD Student",
+     "photo": "arijit-das-adhikary",
+     "education": "M.Sc in Botany, University of Calcutta (Ballygunge Science College)",
+     "research": "Understanding Mechanisms of Regulation of Antibiotic Resistance Conferring Genes"
+    },
+    {
+     "name": "Dhananjay Yadav",
+     "role": "PhD Student",
+     "photo": "dhananjay-yadav",
+     "education": "M.Sc. In Chemistry, Banaras Hindu University Varanasi",
+     "research": "Development of Inhibitors against antibiotic resistance conferring methyltransferases"
+    },
+    {
+     "name": "Ankit Singh",
+     "role": "PhD Student",
+     "photo": "ankit-singh",
+     "education": "M.Sc Chemistry, JNU",
+     "research": "Engeneering whole cell biosensor for bi aromatic compounds and Elucidating biomolecular conformational dynamics using smFRET and Cryo-EM"
+    },
+    {
+     "name": "Tatwasha Ray",
+     "role": "PhD Student",
+     "photo": "tatwasha-ray",
+     "education": "M.Sc Chemistry, JNU New Delhi",
+     "research": "Biophysical Study of Antibiotic Resistance Conferring Proteins"
+    },
+    {
+     "name": "Susivadani G T",
+     "role": "PhD Student",
+     "photo": "susivadani-g-t",
+     "education": "MSc in Biotechnology, Symbiosis School of Biological Sciences",
+     "research": "Biosensors"
+    },
+    {
+     "name": "Quratulen Khan",
+     "role": "PhD Student",
+     "photo": "quratulen-khan",
+     "education": "MSc in Biotechnology, St. Xavier’s College, Mumbai",
+     "research": "AMR Diagnostic"
+    },
+    {
+     "name": "Shivani Kesari",
+     "role": "PhD Student",
+     "photo": "shivani-kesari",
+     "education": "M. Sc in Biotechnology, JNU",
+     "research": "Understanding mechanisms of gene regulation behind AMR development"
+    }
+   ]
+  },
+  {
+   "name": "Staff",
+   "people": [
+    {
+     "name": "Harshada Malvi",
+     "role": "Senior Research Technical Fellow/ Facility Manager",
+     "photo": "harshada-malvi",
+     "education": "M.Sc in Biotechnology, St. Xavier's College- Autonomous, Mumbai.",
+     "research": "Protein Crystallography and Cryogenic Transmission Electron Microscopy."
+    }
+   ]
+  }
+ ],
+ "projectStudents": [
+  {
+   "name": "Saurav Kumar",
+   "note": "Project Student"
+  },
+  {
+   "name": "Karan Chennaram Choudhary",
+   "note": "Pillai University, Navi Mumbai"
+  },
+  {
+   "name": "Tapash Mondal",
+   "note": "MSc, IIT Bombay"
+  },
+  {
+   "name": "Subh",
+   "note": "MSc, IIT Bombay"
+  }
+ ],
+ "alumni": [
+  {
+   "name": "Post-Doctoral Fellow",
+   "people": [
+    {
+     "name": "Dr. Venuka Durani",
+     "photo": "venuka-durani",
+     "details": [
+      "Current Affiliation: DST-INSPIRE Faculty, Macromolecular Crystallography Section, HP&SRPD, BARC stationed at Protein Crystallography Beamline (BL21) Indus 2 Synchrotron, RRCAT, Indore"
+     ]
+    },
+    {
+     "name": "Dr. Jessy John",
+     "photo": "jessy-john",
+     "details": [
+      "Current Affiliation: Faculty in the Department of Biophysics, University of Mumbai, India"
+     ]
+    },
+    {
+     "name": "Dr. Padmini Sandhu",
+     "photo": "padmini-sandhu",
+     "details": [
+      "Current Affiliation: Postdoctoral Researcher, Institute Of Microbial Technology"
+     ]
+    },
+    {
+     "name": "Dr. Preeti Pandey",
+     "photo": "preeti-pandey"
+    },
+    {
+     "name": "Dr. Sumita Das",
+     "photo": "sumita-das",
+     "details": [
+      "Current Affiliation: Post-doctoral Fellow, Department of Biochemistry and Molecular Biology, Tulane University, New Orleans, Louisiana.",
+      "Research Area: Development of Nanomaterial-based platform for Pancreatic Cancer Biomarker Detection"
+     ]
+    },
+    {
+     "name": "Dr. Aparna Vilas Dongre",
+     "photo": "aparna-vilas-dongre",
+     "details": [
+      "Current Affiliation: Assistant Professor- Microbiology, Mithibai College, Vile Parle West, Mumbai"
+     ]
+    },
+    {
+     "name": "Dr. Tinku Dhankar",
+     "photo": "tinku-dhankar",
+     "details": [
+      "Current Affiliation: Assistant Professor - Chemistry, Kishinchand Chellaram (KC) College, Churchgate, Mumbai"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PhD Students",
+   "people": [
+    {
+     "name": "Dr. Ajay Singh Tanwar",
+     "photo": "ajay-singh-tanwar",
+     "details": [
+      "Moved to: Post Doctoral Fellow, Thomas Jefferson University, Philadelphia, USA",
+      "Current Affiliation: Senior Research Technologist at St. Jude Children's Research Hospital - ALSAC"
+     ]
+    },
+    {
+     "name": "Dr. Aruna Bitra",
+     "photo": "aruna-bitra",
+     "details": [
+      "Moved to: Post-Doctoral Fellow, La Jolla Institute for Immunology",
+      "Current Affiliation: Senior Principal Scientist @Pfizer",
+      "| Protein and antibody engineer | T cell biologist |"
+     ]
+    },
+    {
+     "name": "Dr. Anwesha Biswas",
+     "photo": "anwesha-biswas",
+     "details": [
+      "She is currently an oil painter based in Chicago. She is a member of the Oil Painters of America (OPA) association and has her paintings in various private collections in the USA and England."
+     ]
+    },
+    {
+     "name": "Dr. Hussain Bhukya",
+     "photo": "hussain-bhukya",
+     "details": [
+      "Moved to: Post Doctoral Research, Monash University, Melbourne, Australia",
+      "Current Affiliation: Assistant Professor, Department of Biology, IISER Tirupati"
+     ]
+    },
+    {
+     "name": "Dr. Shamayeeta Ray",
+     "photo": "shamayeeta-ray",
+     "details": [
+      "Moved to: Postdoctoral fellow at Harvard University, USA",
+      "Current Affiliation: Research Scientist at Harvard University"
+     ]
+    },
+    {
+     "name": "Dr. Vandana Gaded",
+     "photo": "vandana-gaded",
+     "details": [
+      "Moved to: Postdoctoral researcher at University of California, Davis, USA",
+      "Current Affiliation: Senior Scientific Account Manager @Meetings.bio"
+     ]
+    },
+    {
+     "name": "Dr. Sukritee Bhaskar",
+     "photo": "sukritee-bhaskar",
+     "details": [
+      "Moved to: Post Doctoral Fellow, Department of Medicine, University of Cambridge, United Kingdom",
+      "Current Affiliation: Research Associate@ University of Cambridge"
+     ]
+    },
+    {
+     "name": "Dr. Ruchika Bhujbalrao",
+     "photo": "ruchika-bhujbalrao",
+     "details": [
+      "Moved to: Post Doctoral Fellow, RNA Biology Laboratory, National Cancer Institute, USA"
+     ]
+    },
+    {
+     "name": "Dr. Nandini Sharma",
+     "photo": "nandini-sharma",
+     "details": [
+      "Moved to: Eagle's Telethon Post Doctoral Associate, The Hormel Institute Medical Research Centre, University of Minnesota, Austin, USA"
+     ]
+    },
+    {
+     "name": "Dr. Jayanti Singh",
+     "photo": "jayanti-singh",
+     "details": [
+      "Moved to: Post Doctoral Associate, Imperial College, London"
+     ]
+    },
+    {
+     "name": "Dr. Juhi Singh",
+     "photo": "juhi-singh",
+     "details": [
+      "Moved to: Post Doctoral Fellow, Washington University, St. Louis",
+      "Current Affiliation: Postdoctoral Research Scholar, University of Chicago, USA"
+     ]
+    },
+    {
+     "name": "Dr. Subhankar Sahu",
+     "photo": "subhankar-sahu",
+     "details": [
+      "Moved to: Post Doctoral Fellow, IBMP-Centre national de la recherche scientifique (CNRS), University of Strasbourg, France",
+      "Research Area: Development of Biosensing Strategies for Real-Time Virus Detection and Surveillance."
+     ]
+    },
+    {
+     "name": "Dr. Rohita Roy",
+     "photo": "rohita-roy",
+     "details": [
+      "Moved to: Post Doctoral Fellow, Stanford University, USA",
+      "Research Area: Design of diagnostic biosensors for detection and treatment of diseases."
+     ]
+    },
+    {
+     "name": "Dr. Dilawar Singh",
+     "photo": "dilawar-singh"
+    },
+    {
+     "name": "Dr. Sini Porathoor",
+     "photo": "sini-porathoor"
+    },
+    {
+     "name": "Dr. Sombuddha Sengupta",
+     "photo": "sombuddha-sengupta",
+     "details": [
+      "Moved to: Post Doctoral Fellow, Ludwig-Maximilians-Universität München, Germany",
+      "Research Area: Structural Biology of the Ribosome"
+     ]
+    },
+    {
+     "name": "Dr. Sukhwinder Singh",
+     "photo": "sukhwinder-singh",
+     "details": [
+      "Moved to: Post Doctoral Fellow, University of Alberta, Canada",
+      "Research Area: Structural Biology of the Membrane Proteins"
+     ]
+    },
+    {
+     "name": "Dr. Criss Dcosta",
+     "photo": "criss-dcosta",
+     "details": [
+      "Moved to: Post Doctoral Fellow, Max Planck Institute of Colloids and Interfaces; Potsdam, Germany",
+      "Research Area: Development of Vaccines"
+     ]
+    },
+    {
+     "name": "Dr. Damini Sahu",
+     "photo": "damini-sahu"
+    }
+   ]
+  }
+ ],
+ "projectAlumni": [
+  "Ankita Rane",
+  "Akansha Manghrani",
+  "Harshada Malvi",
+  "Priyanka Dhakane",
+  "Pranay Joshi",
+  "Sreelaja Sasi",
+  "Sini Porathoor",
+  "Sneha Joseph",
+  "Anjum Shaikh",
+  "Essak Khan",
+  "Areetha D'sousa",
+  "Danish Khan",
+  "Suraj Sahoo",
+  "Mayank Boob",
+  "Rahul",
+  "Deepanshu",
+  "Vasudha Iyer",
+  "Charu Khera",
+  "Payal Arora",
+  "Shaifali Saroha",
+  "Ajit Yadav",
+  "Priyanda Giri",
+  "Arunima Bhattacharya",
+  "Sushant Kumar Pal",
+  "Soumyashree Ghosh",
+  "Vanshika Agarwal",
+  "Priyanka Swami",
+  "Pushkar Sane",
+  "Akshay Sawant",
+  "Mayuresh Chari",
+  "Jyotirshikha Dalal",
+  "Jaskaran Singh",
+  "Kartik Dixit",
+  "Anmol Kamath",
+  "Arushi Bhandari",
+  "Suketu Dutta",
+  "Anjan Pal",
+  "Uditi Mandal",
+  "Subhranil Chandra",
+  "Nishita Malhan",
+  "Ankan Das"
+ ]
+}

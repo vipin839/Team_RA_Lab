@@ -1,0 +1,59 @@
+---
+import '@fontsource-variable/schibsted-grotesk/wght.css';
+import '../styles/site.css';
+import Logo from '../components/Logo.astro';
+import Out from '../components/Out.astro';
+import site from '../data/site.json';
+
+interface Props { title?: string; description?: string; page: string }
+const { title, description = site.description, page } = Astro.props;
+const full = title ? `${title} | ${site.short}, IIT Bombay` : `${site.name} | ${site.pi}, IIT Bombay`;
+const nav = [
+  ['Research', '/research/'], ['Publications', '/publications/'], ['Structures', '/structures/'],
+  ['Team', '/team/'], ['Contact', '/contact/'],
+];
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{full}</title>
+  <meta name="description" content={description} />
+  <meta name="theme-color" content="#ecf3fe" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={site.name} />
+  <meta property="og:title" content={full} />
+  <meta property="og:description" content={description} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script is:inline>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <a class="brand" href="/" aria-label="RA Lab home"><Logo /><span>RA Lab</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      {nav.map(([label, href]) => <a href={href} aria-current={path === href ? 'page' : path.startsWith(href) ? 'true' : undefined}>{label}</a>)}
+    </nav>
+  </header>
+  <main id="main" data-page={page} data-title={full}><slot /></main>
+  <footer class="site-foot">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-name">{site.name}</p>
+        <address>{site.address.map((l) => <>{l}<br /></>)}</address>
+      </div>
+      <nav aria-label="Footer">{nav.map(([label, href]) => <a href={href}>{label}</a>)}</nav>
+      <div class="foot-links">
+        <a href={`mailto:${site.email}`}>{site.email}</a>
+        {site.links.map((l) => <Out href={l.href}>{l.label}</Out>)}
+      </div>
+    </div>
+    <p class="foot-note">{!site.official && <>Design study. This is not yet the lab’s official website. </>}Text, photos and figures from the lab’s current website. Molecular coordinates from the Protein Data Bank.</p>
+  </footer>
+  <script>import '../scripts/main.ts';</script>
+</body>
+</html>

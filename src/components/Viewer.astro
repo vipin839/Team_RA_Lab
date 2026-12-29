@@ -1,0 +1,9 @@
+---
+// A rotating molecule with a still image behind it, for browsers without WebGL2.
+const { s, label, eager = false, poster } = Astro.props;
+const id = s.id.toLowerCase();
+---
+<div class="viewer" data-viewer data-src={`/data/${id}.json`} data-colors={JSON.stringify(s.colors ?? {})} data-eager={eager ? '' : undefined}>
+  <img class="poster" src={poster ?? `/img/${id}.webp`} alt={label} width="1200" height="1200" fetchpriority={eager ? 'high' : undefined} loading={eager ? undefined : 'lazy'} />
+  <canvas aria-hidden="true"></canvas>
+</div>

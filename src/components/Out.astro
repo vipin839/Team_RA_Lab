@@ -1,0 +1,5 @@
+---
+// A link that leaves the site.
+const { href, class: cls } = Astro.props;
+---
+<a class:list={['out', cls]} href={href} rel="noopener"><slot /><svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.500 10.500 10.300 1.700M3.500 1.500h7v7"/></svg></a>

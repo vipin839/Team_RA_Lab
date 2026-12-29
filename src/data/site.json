@@ -1,0 +1,58 @@
+{
+ "name": "Structural Biochemistry Lab",
+ "short": "RA Lab",
+ "pi": "Dr. Ruchi Anand",
+ "institution": "Department of Chemistry, IIT Bombay",
+ "description": "The research focus of our group is on structural biochemistry. We employ a combination of X-ray crystallography, cryogenic electron microscopy and biochemical techniques.",
+ "official": false,
+ "email": "ruchi@chem.iitb.ac.in",
+ "address": [
+  "Department of Chemistry",
+  "Indian Institute of Technology Bombay",
+  "Powai, Mumbai 400076"
+ ],
+ "links": [
+  {
+   "label": "The RA Lab on X",
+   "href": "https://x.com/TheRALab1"
+  },
+  {
+   "label": "Current lab site",
+   "href": "https://structuralbioiitb.wixsite.com/ruchianand"
+  }
+ ],
+ "phone": "022-2576 7165",
+ "fax": "022-2576 7152",
+ "welcome": [
+  "The research focus of our group is on structural biochemistry. We employ a combination of X-ray crystallography, cryogenic electron microscopy and biochemical techniques to develop insights into various cellular pathways.",
+  "In particular, we employ structural information to understand mechanism of catalysis of enzymes involved in select biosynthetic pathways. Our major research areas include study of the mechanism of catalytic coupling and channeling of unstable intermediates in purine metabolism and unraveling the intricacies of antibiotic resistance conferring methyl transferases.",
+  "We are also involved in developing broad spectrum sensors to monitor water pollution and employ a combination of sequence and structural information to decipher structure-activity and evolutionary relationships of enzymes involved in nucleobase deamination. In addition, our laboratory studies proteins involved in antibiotic production in various streptomyces species.",
+  "Together these studies facilitate in identification and design of novel drug targets and aid in rationally engineering an enzyme with therapeutic and environmental applications."
+ ],
+ "funders": [
+  [
+   "csir",
+   "Council of Scientific and Industrial Research"
+  ],
+  [
+   "dst",
+   "Department of Science and Technology"
+  ],
+  [
+   "india-alliance",
+   "DBT/Wellcome Trust India Alliance"
+  ],
+  [
+   "serb",
+   "Science and Engineering Research Board"
+  ],
+  [
+   "dae",
+   "Department of Atomic Energy"
+  ],
+  [
+   "dbt",
+   "Department of Biotechnology"
+  ]
+ ]
+}
