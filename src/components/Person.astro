@@ -4,7 +4,7 @@
 const { p, row = false, role = false } = Astro.props;
 const initials = p.name.replace(/^Dr\. /, '').split(' ').map((w: string) => w[0]).slice(0, 2).join('');
 const facts = row ? (p.details ?? []) : [p.education && `Education: ${p.education}`, p.research && `Research Area: ${p.research}`].filter(Boolean);
-const H = row ? 'h4' : 'h3';
+const H = 'h3';
 ---
 <div class:list={['person', { row }]}>
   {p.photo

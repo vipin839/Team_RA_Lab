@@ -9,9 +9,8 @@ import structures from '../data/structures.json';
 import pubs from '../data/publications.json';
 import site from '../data/site.json';
 import Figure from '../components/Figure.astro';
-import research from '../data/research.json';
 const hero = structures[0];
-const latest = pubs.slice(0, 4);
+const latest = pubs.slice(0, 3);
 ---
 <Base page="home">
   <section class="hero" data-stage>
@@ -35,26 +34,20 @@ const latest = pubs.slice(0, 4);
   <section class="wrap band about" id="about">
     <h2>Welcome to the Structural Biochemistry Group</h2>
     <img src="/photos/lab-1.webp" alt="Two lab members working at the computers used for structure analysis" width="1200" height="800" loading="lazy" />
-    <div class="about-text">{site.welcome.map((p) => <p set:html={sci(p)} />)}</div>
+    <div class="about-text"><p set:html={sci(site.welcome[0])} /><a class="btn" href="/about/">View more about the lab</a></div>
   </section>
 
   <section class="areas"><div class="wrap band">
-    <div class="head-row"><h2>Research areas</h2><a class="btn quiet" href="/research/">Read about our research</a></div>
-    <ul class="area-list">
-      {themes.map((t) => {
-        const area = research.sections.find((s) => s.topics.includes(t.slug))!;
-        return <li><a href={`/research/#${t.slug}`}>
-          <Figure slug={t.slug} alt="" />
-          <div>{area.name !== t.name && <span class="area-name">{area.name}</span>}<h3>{t.name}</h3><p set:html={sci(t.short)} /></div>
-        </a></li>;
-      })}
+    <div class="head-row"><h2>Research areas</h2><a class="btn quiet" href="/research/">View all research</a></div>
+    <ul class="area-list swipe" tabindex="0" aria-label="Research areas">
+      {themes.map((t) => <li><a href={`/research/${t.slug}/`}><Figure slug={t.slug} alt="" /><div><h3>{t.name}</h3><p set:html={sci(t.short)} /><span class="more">View more</span></div></a></li>)}
     </ul>
   </div></section>
 
   <section class="gallery-band">
     <div class="wrap">
       <div class="head-row"><h2>Structure gallery</h2><p>Drawn from the coordinates in the Protein Data Bank, with a colour for each chain. Open one to turn it in 3D.</p></div>
-      <ul class="stills">
+      <ul class="stills swipe" tabindex="0" aria-label="Structures">
         {structures.slice(0, 6).map((s) => (
           <li><a href={`/structures/#${s.id.toLowerCase()}`} data-pick={s.id.toLowerCase()}>
             <img src={`/img/${s.id.toLowerCase()}.webp`} alt="" width="600" height="600" loading="lazy" />

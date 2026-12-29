@@ -1,10 +1,12 @@
 ---
-import Base from '../layouts/Base.astro';
-import Out from '../components/Out.astro';
-import Person from '../components/Person.astro';
-import team from '../data/team.json';
-import site from '../data/site.json';
-const { pi, groups, projectStudents, alumni, projectAlumni } = team;
+import Base from '../../layouts/Base.astro';
+import Out from '../../components/Out.astro';
+import Person from '../../components/Person.astro';
+import team from '../../data/team.json';
+import site from '../../data/site.json';
+const { pi, groups, projectStudents, alumni } = team;
+const count = alumni.reduce((n, g) => n + g.people.length, 0);
+const faces = alumni.flatMap((g) => g.people).filter((p) => p.photo).slice(0, 8);
 ---
 <Base page="team" title="Team" description={`People at the Structural Biochemistry Lab, IIT Bombay, led by ${pi.name}.`}>
   <header class="wrap page-head"><h1>Team</h1></header>
@@ -25,10 +27,9 @@ const { pi, groups, projectStudents, alumni, projectAlumni } = team;
     <section class="wrap group"><h2>{g.name}</h2><ul class:list={['cards', { few: g.people.length < 3 }]}>{g.people.map((p) => <li><Person p={p} role={g.name === 'Staff'} /></li>)}</ul></section>
   ))}
   <section class="wrap group"><h2>Project Students</h2><ul class="plain-people">{projectStudents.map((p) => <li><h3>{p.name}</h3><p>{p.note}</p></li>)}</ul></section>
-  <section class="alumni"><div class="wrap">
+  <section class="alumni"><div class="wrap alumni-link">
     <h2>Alumni</h2>
-    {alumni.map((g) => <><h3>{g.name}</h3><ul class="rows">{g.people.map((p) => <li><Person p={p} row /></li>)}</ul></>)}
-    <h3>Project Students</h3>
-    <ul class="names">{projectAlumni.map((n) => <li>{n}</li>)}</ul>
+    <ul class="faces" aria-hidden="true">{faces.map((p) => <li><img src={`/photos/${p.photo}.webp`} alt="" width="480" height="480" loading="lazy" /></li>)}</ul>
+    <a class="btn" href="/team/alumni/">View all {count} alumni</a>
   </div></section>
 </Base>

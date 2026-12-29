@@ -25,6 +25,7 @@ const topics = [...themes.map((t) => [t.slug, t.name]), ['other', 'Other work']]
           <ol class="papers">{pubs.filter((p) => p.year === y).map((p) => <li data-topic={p.theme}><Paper p={p} /></li>)}</ol>
         </section>
       ))}
+      <button type="button" class="btn quiet show-more" data-more hidden>Show more papers</button>
       <div class="empty" data-empty hidden><p>No papers match this search.</p><button type="button" class="btn quiet" data-clear>Clear search and topic</button></div>
     </div>
   </div>

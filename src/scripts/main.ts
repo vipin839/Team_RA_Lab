@@ -100,6 +100,9 @@ if (pubs) {
   const q = $<HTMLInputElement>('[name=q]', form)!;
   const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const items = $$('li[data-topic]', pubs).map((el) => ({ el, text: fold(el.textContent!.replace(/\s+/g, ' ')) }));
+  const more = $<HTMLButtonElement>('[data-more]', pubs)!;
+  const STEP = 12;
+  let limit = STEP;
   const topic = () => $<HTMLInputElement>('[name=topic]:checked', form)!.value;
   const apply = () => {
     const words = fold(q.value).split(/\s+/).filter(Boolean);
@@ -107,11 +110,12 @@ if (pubs) {
     let n = 0;
     for (const { el, text } of items) {
       const ok = (!t || el.dataset.topic === t) && words.every((w) => text.includes(w));
-      el.hidden = !ok;
       if (ok) n++;
+      el.hidden = !ok || n > limit;
     }
     $$('[data-year]', pubs).forEach((y) => { y.hidden = !$('li:not([hidden])', y); });
     $('[data-empty]', pubs)!.hidden = n > 0;
+    more.hidden = n <= limit;
     $('[data-count]', pubs)!.textContent = n === items.length ? `${n} papers` : `${n} of ${items.length} papers`;
     if (!document.documentElement.dataset.preview) {
       const u = new URL(location.href);
@@ -123,15 +127,22 @@ if (pubs) {
   q.value = params.get('q') ?? q.value;
   const wanted = $$<HTMLInputElement>('[name=topic]', form).find((r) => r.value === params.get('topic'));
   if (wanted) wanted.checked = true;
-  form.addEventListener('input', apply);
+  form.addEventListener('input', () => { limit = STEP; apply(); });
+  more.addEventListener('click', () => {
+    const from = limit;
+    limit += STEP;
+    apply();
+    // Keep keyboard users in place: continue from the first paper just added.
+    items.filter(({ el }) => !el.hidden)[from]?.el.querySelector('a')?.focus({ preventScroll: true });
+  });
   form.addEventListener('submit', (e) => { e.preventDefault(); apply(); });
-  $('[data-clear]', pubs)!.addEventListener('click', () => { form.reset(); q.value = ''; apply(); q.focus(); });
-  if (q.value || topic()) apply();
+  $('[data-clear]', pubs)!.addEventListener('click', () => { form.reset(); q.value = ''; limit = STEP; apply(); q.focus(); });
+  apply();
   // In the single-file preview, "papers on this topic" links set the filter directly.
   document.addEventListener('click', (e) => {
     const t = (e.target as Element).closest<HTMLElement>('a[data-topic-link]')?.dataset.topicLink;
     const r = t && $$<HTMLInputElement>('[name=topic]', form).find((x) => x.value === t);
-    if (r) { r.checked = true; q.value = ''; apply(); }
+    if (r) { r.checked = true; q.value = ''; limit = STEP; apply(); }
   });
 }
 

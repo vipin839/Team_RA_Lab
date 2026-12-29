@@ -4,40 +4,25 @@ import Base from '../../layouts/Base.astro';
 import Figure from '../../components/Figure.astro';
 import themes from '../../data/themes.json';
 import research from '../../data/research.json';
-import structures from '../../data/structures.json';
-import pubs from '../../data/publications.json';
 const topic = (slug: string) => themes.find((t) => t.slug === slug)!;
-const count = (slug: string) => pubs.filter((p) => p.theme === slug).length;
+const focus = research.focus.split('. ')[0] + '.';
 ---
 <Base page="research" title="Research" description="Research at the Structural Biochemistry Lab, IIT Bombay: origins of antibiotic resistance, new drug targets and biosensors against water pollution.">
-  <header class="wrap page-head">
-    <h1>Research</h1>
-    <p class="lead">{research.focus}</p>
-    <nav class="jump" aria-label="Research topics">{themes.map((t) => <a href={`#${t.slug}`}>{t.name}</a>)}</nav>
-  </header>
+  <header class="wrap page-head"><h1>Research</h1><p class="lead">{focus}</p></header>
   <div class="areas">
     {research.sections.map((s) => {
-      const single = s.topics.length === 1;
+      const single = s.topics.length === 1, H = single ? 'h2' : 'h3';
       return (
         <section class="area wrap">
           {!single && <h2>{s.name}</h2>}
-          {s.topics.map((slug) => {
-            const t = topic(slug), H = single ? 'h2' : 'h3';
-            const shown = structures.filter((q) => q.theme === slug);
-            return (
-              <article class="topic" id={slug}>
-                <H>{t.name}</H>
-                <Figure slug={slug} alt={t.alt} scroll />
-                <div class="topic-body">
-                  <div class="topic-links">
-                    <a href={`/publications/?topic=${slug}`} data-topic-link={slug}>{count(slug)} papers on this topic</a>
-                    {shown.map((q) => <a href={`/structures/#${q.id.toLowerCase()}`} data-pick={q.id.toLowerCase()}>View {q.id} in 3D</a>)}
-                  </div>
-                  <div class="topic-text">{t.text.map((p) => <p set:html={sci(p)} />)}</div>
-                </div>
-              </article>
-            );
-          })}
+          <ul class:list={['topics', { single }]}>
+            {s.topics.map(topic).map((t) => (
+              <li id={t.slug}>
+                <Figure slug={t.slug} alt={t.alt} />
+                <div><H>{t.name}</H><p set:html={sci(t.short)} /><a class="btn quiet" href={`/research/${t.slug}/`} aria-label={`View more about ${t.name}`}>View more</a></div>
+              </li>
+            ))}
+          </ul>
         </section>
       );
     })}

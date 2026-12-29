@@ -43,7 +43,7 @@ const paper = (doi: string) => pubs.find((p) => p.doi === doi);
             <div><dt>Source</dt><dd><Fragment set:html={sci(s.organism)} /></dd></div>
             <div><dt>Method</dt><dd>{s.method}, {s.resolution}</dd></div>
             {p && <div><dt>Paper</dt><dd><Out href={`https://doi.org/${s.doi}`}>{p.journal} ({p.year})</Out></dd></div>}
-            {s.theme && <div><dt>Topic</dt><dd><a href={`/research/#${s.theme}`}>{themes.find((t) => t.slug === s.theme)!.name}</a></dd></div>}
+            {s.theme && <div><dt>Topic</dt><dd><a href={`/research/${s.theme}/`}>{themes.find((t) => t.slug === s.theme)!.name}</a></dd></div>}
           </dl>
         </article>
       ); })}

@@ -1,0 +1,19 @@
+---
+import { sci } from '../scripts/sci';
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+import research from '../data/research.json';
+const [intro, ...rest] = site.welcome;
+---
+<Base page="about" title="About" description={site.description}>
+  <header class="wrap page-head"><h1>About the lab</h1><p class="lead" set:html={sci(intro)} /></header>
+  <div class="wrap photo-pair">
+    <img src="/photos/lab-1.webp" alt="Two lab members working at the computers used for structure analysis" width="1200" height="800" />
+    <img src="/photos/lab-2.webp" alt="A fume hood beside a protein purification system on the lab bench" width="1200" height="670" />
+  </div>
+  <div class="wrap band details">
+    <section><h2>What we study</h2><div>{rest.map((p) => <p set:html={sci(p)} />)}</div></section>
+    <section><h2>Research focus</h2><div><p set:html={sci(research.focus)} /><a class="btn" href="/research/">View our research</a></div></section>
+    <section><h2>The people</h2><div><p>The group is led by {site.pi}, Department of Chemistry, IIT Bombay.</p><a class="btn quiet" href="/team/">Meet the team</a></div></section>
+  </div>
+</Base>

@@ -9,7 +9,7 @@ interface Props { title?: string; description?: string; page: string }
 const { title, description = site.description, page } = Astro.props;
 const full = title ? `${title} | ${site.short}, IIT Bombay` : `${site.name} | ${site.pi}, IIT Bombay`;
 const nav = [
-  ['Research', '/research/'], ['Publications', '/publications/'], ['Structures', '/structures/'],
+  ['About', '/about/'], ['Research', '/research/'], ['Publications', '/publications/'], ['Structures', '/structures/'],
   ['Team', '/team/'], ['Contact', '/contact/'],
 ];
 const path = Astro.url.pathname;

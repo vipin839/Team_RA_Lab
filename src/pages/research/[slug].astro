@@ -1,0 +1,34 @@
+---
+import { sci } from '../../scripts/sci';
+import Base from '../../layouts/Base.astro';
+import Figure from '../../components/Figure.astro';
+import Paper from '../../components/Paper.astro';
+import themes from '../../data/themes.json';
+import research from '../../data/research.json';
+import structures from '../../data/structures.json';
+import pubs from '../../data/publications.json';
+export function getStaticPaths() {
+  return themes.map((t, i) => ({ params: { slug: t.slug }, props: { t, next: themes[(i + 1) % themes.length] } }));
+}
+const { t, next } = Astro.props;
+const area = research.sections.find((s) => s.topics.includes(t.slug))!.name;
+const papers = pubs.filter((p) => p.theme === t.slug);
+const shown = structures.filter((s) => s.theme === t.slug);
+---
+<Base page={`research-${t.slug}`} title={t.name} description={t.short}>
+  <header class="wrap page-head"><a class="up" href="/research/">Research</a><h1>{t.name}</h1>{area !== t.name && <p class="lead">{area}</p>}</header>
+  <div class="areas">
+    <div class="wrap topic-figure"><Figure slug={t.slug} alt={t.alt} scroll /></div>
+    <div class="wrap details">{t.text.map((x) => <section><h2 set:html={sci(x.heading)} /><div><p set:html={sci(x.body)} /></div></section>)}</div>
+  </div>
+  {shown.length > 0 && <section class="gallery-band"><div class="wrap">
+    <h2>Structures on this topic</h2>
+    <ul class="stills swipe" tabindex="0" aria-label="Structures on this topic">{shown.map((s) => <li><a href={`/structures/#${s.id.toLowerCase()}`} data-pick={s.id.toLowerCase()}>
+      <img src={`/img/${s.id.toLowerCase()}.webp`} alt="" width="1200" height="1200" loading="lazy" /><span class="still-name">{s.id}</span><span class="still-id" set:html={sci(s.name)} /></a></li>)}</ul>
+  </div></section>}
+  <section class="wrap band split">
+    <div><h2>Papers on this topic</h2><a class="btn quiet" href={`/publications/?topic=${t.slug}`} data-topic-link={t.slug}>View all {papers.length} papers</a></div>
+    <ol class="papers">{papers.slice(0, 4).map((p) => <li><Paper p={p} /></li>)}</ol>
+  </section>
+  <nav class="wrap next" aria-label="Next topic"><a href={`/research/${next.slug}/`}><span>Next topic</span><strong>{next.name}</strong></a></nav>
+</Base>
